@@ -1,0 +1,90 @@
+source_id: 10.52611/confluencia.2026.1821
+source_type: doi
+source_tier: peer_reviewed
+source_url: https://doi.org/10.52611/confluencia.2026.1821
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: https://revistas.udd.cl/index.php/confluencia/es/article/download/1821/1168
+abstract_source: null
+language: es
+pmid: null
+doi: 10.52611/confluencia.2026.1821
+pmcid: null
+title: 'Tumor testicular de células de la granulosa juvenil en el período neonatal: diagnóstico y manejo a propósito de dos casos clínicos (Juvenile testicular granulosa cell tumor in the neonatal period: diagnosis and management of two clinical cases)'
+journal: Revista Confluencia
+year: 2026
+first_author: Bozzo Ahumada FP
+study_type: case_series
+tumor_site: testis
+n_jgct_patients: 2
+age_range: newborn (ultrasound at 48 hours) and 35 days at surgery
+alterations: []
+treatments:
+- regimen: 'Radical inguinal orchiectomy (case A: left, high ligation of the cord; case B: right orchiectomy with contralateral orchidopexy)'
+  setting: infant testicular JGCT in an undescended (intra-abdominal) testis
+  n: 2
+  outcome: Good postoperative course in both; follow-up duration not stated
+presentation:
+- undescended (intra-abdominal) testis with solid-cystic mass
+- scrotal mass (case B)
+- AFP >1000 in case B
+key_findings:
+- Two Chilean infants (Clínica Alemana de Santiago) had testicular JGCT, both in undescended intra-abdominal testes; reported under CARE guidelines.
+- 'Case A: term newborn with left cryptorchidism; ultrasound at 48 hours showed a vascularized heterogeneous solid-cystic lesion of about 1.5 cm in the intra-abdominal left testis; AFP, LDH and beta-hCG were normal; inguinal orchiectomy found a 14 mm indurated mass; histology showed a solid-cystic tumor replacing almost the whole testis, no vascular invasion or extension to epididymis or cord; IHC positive for inhibin, calretinin, WT1 and FOXL2, negative for SALL4 and beta-catenin.'
+- 'Case B: 1-month-old boy with absent right testis; ultrasound showed an enlarged intra-abdominal right testis (2.0 x 1.4 x 2.0 cm), heterogeneous with anechoic areas, reported as possible yolk sac tumor; AFP >1000 (reference 0-5.8), beta-hCG and LDH normal; 14 days later a transilluminating right scrotal mass appeared.'
+- Case B had right orchiectomy with contralateral orchidopexy at 35 days; the testis was totally replaced by a multicystic tumor; IHC positive for calretinin, inhibin A, BRG1-SMARCA4 and WT1, negative for SALL4, PLAP, glypican 3 and AFP.
+- 'Both patients had radical orchiectomy rather than testis-sparing surgery: in case A no preservable testicular tissue was seen on ultrasound; in case B, the AFP elevation (which may be physiological in infants) left preoperative uncertainty versus yolk sac tumor.'
+- The authors stress that age and physiological AFP elevation in infancy must be considered when distinguishing JGCT from yolk sac tumor, and that immunohistochemistry settled the diagnosis in both cases.
+relevance_to_jgct: Two infant testicular JGCTs in undescended testes, one with AFP >1000 that mimicked yolk sac tumor; illustrates the differential diagnosis and the choice of radical orchiectomy.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: Spanish-language article read in the original. Written by medical students; follow-up duration not stated. Discussion statements (JGCT <5% or about 6% of prepubertal testicular tumors, GnRH-analogue therapy in a bilateral case) are the authors citing other studies.
+review_status: draft
+reviewed_by: null
+reviewed_on: null
+patients:
+- id: A
+  sex: M
+  age_years: 0.0
+  site: testis
+  stage: null
+  stage_system: null
+  rupture: null
+  malignant_ascites: null
+  mitoses_per_10hpf: null
+  tumor_size_cm: 1.4
+  presentation:
+  - other
+  syndrome: null
+  surgery: orchiectomy
+  chemotherapy: none
+  chemo_setting: none
+  relapse: null
+  relapse_months: null
+  outcome: unknown
+  follow_up_months: null
+  notes: cryptorchidism found at neonatal exam, mass on ultrasound; intra-abdominal left testis; markers normal; good postoperative course, follow-up length not stated
+- id: B
+  sex: M
+  age_years: 0.1
+  site: testis
+  stage: null
+  stage_system: null
+  rupture: null
+  malignant_ascites: null
+  mitoses_per_10hpf: null
+  tumor_size_cm: 2.0
+  presentation:
+  - scrotal_mass
+  - other
+  syndrome: null
+  surgery: orchiectomy
+  chemotherapy: none
+  chemo_setting: none
+  relapse: null
+  relapse_months: null
+  outcome: unknown
+  follow_up_months: null
+  notes: cryptorchidism; surgery at 35 days; AFP >1000; intra-abdominal right testis; good postoperative course, follow-up length not stated

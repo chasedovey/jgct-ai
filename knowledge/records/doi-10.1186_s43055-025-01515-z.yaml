@@ -2,16 +2,16 @@ source_id: 10.1186/s43055-025-01515-z
 source_type: doi
 source_tier: peer_reviewed
 source_url: https://doi.org/10.1186/s43055-025-01515-z
-retrieved_on: '2026-10-31'
-evidence_basis: abstract
-full_text_source: null
-abstract_source: https://doi.org/10.1186/s43055-025-01515-z
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: https://link.springer.com/content/pdf/10.1186/s43055-025-01515-z.pdf
+abstract_source: null
 language: en
 pmid: null
 doi: 10.1186/s43055-025-01515-z
 pmcid: null
 title: 'Cystic juvenile granulosa cell tumor with late onset: radiologic and pathologic challenges—a case report'
-journal: The Egyptian Journal of Radiology and Nuclear Medicine
+journal: Egyptian Journal of Radiology and Nuclear Medicine
 year: 2025
 first_author: F. A. Denewar
 study_type: case_report
@@ -21,20 +21,44 @@ age_range: 35 years
 alterations: []
 treatments:
 - regimen: Laparoscopic cystectomy
-  setting: multilocular cystic JGCT, normal tumor markers
+  setting: left adnexal multilocular cystic mass, O-RADS 4 (stage not reported)
   n: 1
-  outcome: Not stated
+  outcome: not reported
 presentation:
-- incidental adnexal cyst found during ultrasound for a missed period
+- missed period for two weeks
+- pelvic mass suspected on examination
+- incidental adnexal cyst on routine ultrasound
 key_findings:
-- A 35-year-old had a multilocular cystic left adnexal lesion with thick irregular enhancing septa and restricted diffusion (O-RADS intermediate risk) and normal tumor markers; laparoscopic cystectomy showed a cystic JGCT.
-- The abstract repeats that about 97% of JGCTs occur before age 30 and that imaging cannot reliably separate cystic JGCT from other ovarian neoplasms.
-relevance_to_jgct: Late-onset purely cystic JGCT with nonspecific MRI features; treated by cystectomy alone.
+- A 35-year-old Egyptian woman (two children; two sisters with endometrial carcinoma and mother with ovarian carcinoma) presented in August 2024 with a two-week missed period; a left adnexal mass was found.
+- 'Tumor markers were normal: beta-hCG <2.0 mIU/mL, CEA 5.45 ng/mL, CA-125 12.52 U/mL, inhibin A 13 pg/mL, inhibin B 106 pg/mL; prolactin and TSH normal; no endometrial hyperplasia.'
+- Ultrasound and 1.5 T MRI showed a 6 x 6.5 x 8 cm anechoic multilocular cystic lesion with thickened irregular septae enhancing like outer myometrium with restricted diffusion and no solid mass, papillary projection or blood products (O-RADS 4 on US and MRI); no ascites.
+- 'Laparoscopic cystectomy: intact multilocular cyst 6 x 8 cm; lining of granulosa cells 3-18 cells thick with macrofollicles and nodules containing basophilic and eosinophilic secretions, round hyperchromatic nuclei without grooves, mild atypia, mild mitotic activity and apoptotic bodies; diagnosis cystic JGCT. No immunohistochemistry is reported.'
+- The authors note the lesion lacked the typical sponge-like, blood-containing appearance of granulosa cell tumors, so imaging was nonspecific; benign follicle cyst is the key pathological differential.
+- No staging, further surgery or follow-up is reported.
+relevance_to_jgct: Adult-onset (35 years) purely cystic JGCT with normal inhibin A and B, illustrating that imaging and markers may not suggest JGCT; radiologic-pathologic correlation.
 conflicts_with: []
 overlaps_with: []
 superseded_by: null
 retracted: false
-notes: Written from the abstract only; no open route to the full text was found. Replace with a full-text record when one can be read.
+notes: Upgraded 2027-01-01 from an abstract record after reading the Springer open-access PDF in full. The full text adds normal inhibin A/B values, the family history, pathology details, and that no IHC, staging or follow-up is reported. Only cystectomy was performed; completion surgery is not mentioned. Height stated as '33.2' in the text (apparent error).
 review_status: draft
 reviewed_by: null
 reviewed_on: null
+patients:
+- id: '1'
+  sex: F
+  age_years: 35
+  site: ovary
+  stage: null
+  rupture: null
+  tumor_size_cm: 8
+  presentation:
+  - menstrual_change
+  - incidental
+  surgery: cystectomy_or_enucleation
+  chemotherapy: null
+  chemo_setting: null
+  relapse: null
+  outcome: unknown
+  follow_up_months: null
+  notes: normal inhibin A and B; cystic JGCT; no IHC

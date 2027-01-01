@@ -2,10 +2,10 @@ source_id: 10.1186/s43054-025-00368-5
 source_type: doi
 source_tier: peer_reviewed
 source_url: https://doi.org/10.1186/s43054-025-00368-5
-retrieved_on: '2026-10-31'
-evidence_basis: abstract
-full_text_source: null
-abstract_source: https://doi.org/10.1186/s43054-025-00368-5
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: https://link.springer.com/content/pdf/10.1186/s43054-025-00368-5.pdf
+abstract_source: null
 language: en
 pmid: null
 doi: 10.1186/s43054-025-00368-5
@@ -17,25 +17,51 @@ first_author: Elbahbity Amany Reda
 study_type: case_report
 tumor_site: ovary
 n_jgct_patients: 1
-age_range: neonate
+age_range: neonate (surgery day 6 of life)
 alterations: []
 treatments:
-- regimen: Surgery plus metformin
-  setting: neonate with Donohue syndrome and bilateral JGCT
+- regimen: Laparotomy on day 6 with subcapsular excision of both ovarian masses; metformin 30 then 45 mg/kg/day from day 9 with 2-hourly feeds for insulin resistance
+  setting: congenital bilateral JGCT in Donohue syndrome; operated for suspected torsion
   n: 1
-  outcome: Died on day 30 of life of fulminant necrotizing enterocolitis
+  outcome: died on day 30 of life of fulminant necrotizing enterocolitis
 presentation:
-- congenital bilateral ovarian tumors
-- Donohue syndrome (severe insulin resistance)
+- antenatal right hemorrhagic ovarian cystic lesion at 37 weeks
+- markedly distended abdomen
+- clitoromegaly
+- prominent nipples
+- suspected ovarian torsion on MRI
 key_findings:
-- A neonate with Donohue syndrome (the most severe insulin-receptor defect, autosomal recessive, gene on 19p13) had congenital bilateral ovarian JGCT, treated surgically and with metformin, and died on day 30 of necrotizing enterocolitis.
-- The authors suggest the tumors are part of the natural course of the syndrome rather than a complication of treatment, and that surgery is needed when ovarian enlargement causes respiratory distress or threatens torsion.
-relevance_to_jgct: Congenital bilateral JGCT in Donohue syndrome, a second report of this association.
+- A full-term (38 weeks) girl of first-cousin parents in Cairo, with severe IUGR (1650 g) and Donohue syndrome features (dysmorphic facies, hypertrichosis, acanthosis nigricans), had a right hemorrhagic ovarian cystic lesion on antenatal ultrasound at 37 weeks.
+- Day-2 labs showed hyperglycemia (290-340 mg/dL), insulin 8559 uIU/mL and C-peptide >40 ng/mL; AFP and beta-hCG were within reference range. Donohue syndrome was diagnosed clinically and biochemically; no genetic testing is reported.
+- Day-3 MRI showed two large complex multilocular cystic lesions (34.7 mL and 7.6 mL) on the right with an enlarged, rotated uterus, raising suspicion of torsion; laparotomy on day 6 found bilateral multilocular cystic ovarian enlargement and both masses were excised subcapsularly.
+- 'Histology: nodular sheets and scattered follicles with luminal basophilic secretions, luteinization, few nuclear grooves, mitoses 5/10 HPF, a minor (<10%) tubular component; inhibin and calretinin strongly positive, SALL4 negative; diagnosis JGCT, bilateral and congenital.'
+- On day 26, estradiol was 44 pg/mL (ref 2-20), testosterone 1.98 ng/mL (ref 0.04-0.66), DHEA-S 265 ug/dL, FSH <0.3 and LH 0.13 mIU/mL, IGF-1 99.6 ng/mL, growth hormone 0.5 ng/mL and TSH 0.49 uIU/mL.
+- She developed cholestasis, hepatomegaly and nephrocalcinosis and died on day 30 of fulminant necrotizing enterocolitis; death was not from the tumor.
+- The authors consider this the first Donohue syndrome case with JGCT fully formed antenatally and argue that JGCT reflects the natural progression of hyperinsulinemia rather than a complication of rIGF-1 treatment (contrasting Weber et al. 2014; citing Brisigotti 1993 congenital bilateral JGCT in leprechaunism).
+relevance_to_jgct: Congenital bilateral JGCT in a neonate with Donohue syndrome (insulin receptor defect), supporting a link between extreme hyperinsulinemia and JGCT independent of IGF-1 therapy.
 conflicts_with: []
 overlaps_with: []
 superseded_by: null
 retracted: false
-notes: Written from the abstract only; no open route to the full text was found. Replace with a full-text record when one can be read.
+notes: Upgraded 2027-01-01 from an abstract record after reading the Springer open-access PDF in full. The full text adds the MRI volumes, surgery on day 6 for suspected torsion, histology (mitoses 5/10 HPF), day-26 hormone profile and that no genetic confirmation of INSR mutation is reported. Stage not reported. Death on day 30 from necrotizing enterocolitis.
 review_status: draft
 reviewed_by: null
 reviewed_on: null
+patients:
+- id: '1'
+  sex: F
+  age_years: 0.016
+  site: ovary
+  stage: null
+  mitoses_per_10hpf: 5
+  presentation:
+  - abdominal_mass_or_distension
+  - torsion
+  syndrome: Donohue syndrome (clinical and biochemical diagnosis)
+  surgery: cystectomy_or_enucleation
+  chemotherapy: none
+  chemo_setting: none
+  relapse: null
+  outcome: died_other
+  follow_up_months: null
+  notes: bilateral congenital; subcapsular excision of both ovarian masses on day 6; died day 30 of necrotizing enterocolitis; torsion suspected, not confirmed in text

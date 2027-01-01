@@ -1,0 +1,38 @@
+source_id: 9c45127d3477
+source_type: url
+source_tier: thesis
+source_url: https://memorial.scholaris.ca/bitstreams/e402e631-ce1d-4a8e-beb5-16acb0a6cb79/download
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: https://memorial.scholaris.ca/bitstreams/e402e631-ce1d-4a8e-beb5-16acb0a6cb79/download
+abstract_source: null
+language: en
+pmid: null
+doi: null
+pmcid: null
+title: Characterization of spontaneous, juvenile-type granulosa cell tumours from SWR mice (MSc thesis)
+journal: Master's thesis, Memorial University of Newfoundland
+year: 2018
+first_author: Lewis C
+study_type: other
+tumor_site: ovary
+n_jgct_patients: null
+age_range: null
+alterations: []
+treatments: []
+presentation: []
+key_findings:
+- 'These are mouse tumours: protein expression in spontaneous juvenile-type granulosa cell tumours from SWR-derived female mice was compared with normal mouse ovaries and the human COV434 granulosa tumour cell line (described as JGCT-like); no patient tumour samples were studied.'
+- Of 288 (SWR x SWR.CAST-X1) F1 females examined at 6 weeks, 32 had macroscopic granulosa cell tumours (11.1%); 6 tumours were used for immunoblotting.
+- Egfr was about 10-fold higher in mouse tumours than in normal ovaries (p<0.0001) and COV434 cells (p=0.0007); Esr2 was about 2-fold lower in tumours than normal ovary and 2-fold lower again in COV434 (p<0.0001).
+- Cyp19a (aromatase) did not differ between tumours and normal ovary but was about 4-fold higher in COV434 than in mouse tumours (p=0.0254); Fshr and Foxl2 did not differ significantly among groups.
+- Sox9 was about 10-fold higher in mouse tumours than normal ovary with a polyclonal antibody (p=0.0113) but not significantly different with a monoclonal antibody (n=4); immunohistochemistry showed clusters of Sox9-positive cells in proliferative tumour regions, of uncertain cell identity; COV434 showed no Sox9.
+relevance_to_jgct: Basic science on mouse juvenile-type granulosa cell tumours and the COV434 cell line; suggests EGFR overexpression and SOX9-positive cells as features worth examining in human JGCT, not shown in patients here.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: 'Master''s thesis (no thesis value in source_type/study_type/source_tier; recorded as url / other / other). Supervisors A. Dorward and J. Doré. Read this run from the downloaded PDF: abstract, table of contents, chapter 3 results in full (immunoblotting and IHC), chapter 5 summary and chapter 6 future directions; discussion skimmed for statements on human JGCT. Introduction (literature) not used for findings. Sample sizes were 3-6 per group.'
+review_status: draft
+reviewed_by: null
+reviewed_on: null

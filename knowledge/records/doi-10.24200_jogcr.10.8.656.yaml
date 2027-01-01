@@ -1,0 +1,69 @@
+source_id: 10.24200/jogcr.10.8.656
+source_type: doi
+source_tier: peer_reviewed
+source_url: https://doi.org/10.24200/jogcr.10.8.656
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: https://www.jogcr.com/article_721339_6a67c52d7c0a17836337f0353189fdd1.pdf
+abstract_source: null
+language: en
+pmid: null
+doi: 10.24200/jogcr.10.8.656
+pmcid: null
+title: 'Juvenile Granulosa Cell Tumor: Successful Pregnancy After Recurrent Mass'
+journal: Journal of Obstetrics, Gynecology and Cancer Research
+year: 2025
+first_author: El-Shafi M
+study_type: case_report
+tumor_site: ovary
+n_jgct_patients: 1
+age_range: 26 years
+alterations: []
+treatments:
+- regimen: Laparoscopic right unilateral salpingo-oophorectomy with omental biopsy; no chemotherapy
+  setting: stage I (as stated in discussion)
+  n: 1
+  outcome: omental recurrence found at second caesarean section
+- regimen: Excision of 2 cm omental recurrence at caesarean section; chemotherapy declined
+  setting: recurrence
+  n: 1
+  outcome: no residual mass on MRI over 1 year; subsequent third pregnancy
+presentation:
+- irregular menstrual cycles
+- abdominal fullness for 6 months
+- weight loss of about 5 kg
+- slowly enlarging painless abdominal mass
+key_findings:
+- A 26-year-old Indonesian woman had 6 months of irregular menses and abdominal fullness, about 5 kg weight loss and a painless right pelvic solid-cystic mass; ultrasound described multilocular cystic masses of 2.0 x 2.7 cm and 2.1 x 1.5 cm from the right ovary; CA-125 was normal.
+- Laparoscopic right unilateral salpingo-oophorectomy with omental biopsy; histology JGCT with low mitoses and no vascular invasion; stage I per the discussion; no chemotherapy.
+- Surveillance every three months for two years; menses normalized and she conceived, delivering by caesarean section at 39 weeks for oligohydramnios; surveillance continued every 2 months November 2019 to September 2022.
+- At a second caesarean section a 2 cm omental mass was excised and confirmed as recurrent JGCT; she declined chemotherapy because the mass was completely removed with no other metastasis.
+- MRI over one year showed no residual mass and a normal left ovary; a year later she became pregnant with a third child, i.e. three pregnancies after the initial diagnosis.
+- The authors argue that small, completely resected recurrences in early-stage JGCT can be managed surgically without chemotherapy while preserving fertility.
+relevance_to_jgct: Adult-onset JGCT with a late omental recurrence discovered incidentally at caesarean section, managed by excision alone, with three pregnancies after fertility-sparing surgery.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: Read in full from the publisher PDF 2027-01-01. The interval from primary surgery to recurrence is not stated explicitly (surveillance dates Nov 2019 to Sep 2022 precede the second pregnancy); relapse_months left null. The abstract says the omental mass was found 'during cesarean delivery'; the text places it at the second caesarean section (the discussion sentence attributing detection to the first caesarean is inconsistent with the case section). Inhibin/AMH values were not reported.
+review_status: draft
+reviewed_by: null
+reviewed_on: null
+patients:
+- id: '1'
+  sex: F
+  age_years: 26
+  site: ovary
+  stage: I
+  stage_system: null
+  presentation:
+  - menstrual_change
+  - abdominal_mass_or_distension
+  surgery: unilateral_salpingo-oophorectomy
+  chemotherapy: none
+  chemo_setting: none
+  relapse: true
+  relapse_months: null
+  outcome: NED
+  follow_up_months: null
+  notes: omental recurrence 2 cm excised at second caesarean; no chemotherapy; NED on MRI 1 year after; three pregnancies after diagnosis

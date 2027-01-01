@@ -36,7 +36,8 @@ key_findings:
 - Authors state about 90% of JGCT are diagnosed in FIGO I and more advanced stages (II-IV) usually have a poor outcome.
 relevance_to_jgct: Documents long-term survival and late (17-year) recurrence in stage III JGCT, with fertility preserved by conservative surgery.
 conflicts_with: []
-overlaps_with: []
+overlaps_with:
+- doi-10.4172_2165-7920.1000542
 superseded_by: null
 retracted: false
 notes: Abstract only. Chemotherapy regimens not specified in abstract. Notable for very late recurrence at 17 years. Written from the abstract only (restored 2026-10-31 under the abstract rule); full text not obtainable by any open route.

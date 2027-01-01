@@ -42,8 +42,10 @@
         "conference_abstract",
         "database",
         "organization",
+        "thesis",
         "other"
-      ]
+      ],
+      "description": "thesis: a doctoral, master's or medical thesis (added 2027-01-01)."
     },
     "source_url": {
       "type": "string",

@@ -1,0 +1,61 @@
+source_id: 10.5281/zenodo.22212528
+source_type: doi
+source_tier: database
+source_url: https://doi.org/10.5281/zenodo.22212528
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: https://zenodo.org/api/records/22212529/files/DICER1%20syndrome%20in%20children%20and%20young%20adult%20patients.xlsx/content
+abstract_source: null
+language: en
+pmid: null
+doi: 10.5281/zenodo.22212528
+pmcid: null
+title: DICER1 syndrome in children and young adult patients
+journal: Zenodo (dataset, CC BY 4.0)
+year: 2026
+first_author: Lozovaya A
+study_type: database_entry
+tumor_site: ovary
+n_jgct_patients: 1
+age_range: 17 years (JGCT patient); 1-20 years whole dataset
+alterations:
+- gene: DICER1
+  alteration: germline NM_177438.3 c.3427_3428del, p.Leu1143ArgfsTer4 (exon 21, frameshift; ACMG/Franklin likely pathogenic)
+  frequency: 1 of 1 JGCT
+  notes: somatic testing not done; segregation not done
+treatments: []
+presentation: []
+key_findings:
+- Clinical-genetic dataset (one spreadsheet, 30 rows) of children and young adults with germline DICER1 variants from Moscow centres (N.N. Blokhin centre, Morozov hospital, Dedov Endocrinology centre, Rogachev centre, Engelhardt Institute).
+- One patient (PM1492), a 17-year-old female, had a juvenile granulosa cell tumor of the right ovary with germline DICER1 c.3427_3428del (p.Leu1143ArgfsTer4), classified likely pathogenic (Franklin ACMG); segregation and somatic testing not done.
+- The same dataset lists 5 ovarian Sertoli-Leydig cell tumours (poorly, moderately differentiated and unspecified) in DICER1 carriers aged 11-20, several with somatic RNase IIIb hotspot second hits (e.g. p.Glu1705Lys, p.Asp1709Gly); no somatic result is given for the JGCT.
+relevance_to_jgct: Adds a JGCT in a germline DICER1 carrier to the evidence that DICER1 syndrome can include ovarian JGCT, not only Sertoli-Leydig cell tumour.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: 'Dataset only: no treatment, stage or outcome data. The spreadsheet has two rows with the same sample ID PM836 (ages 2 and 15, same variant, differing exon numbers), suggesting a data-entry error. Concept DOI 10.5281/zenodo.22212528, version DOI 10.5281/zenodo.22212529. No accompanying paper was found; if one is published, the patient may overlap.'
+review_status: draft
+reviewed_by: null
+reviewed_on: null
+patients:
+- id: PM1492
+  sex: F
+  age_years: 17
+  site: ovary
+  stage: null
+  stage_system: null
+  rupture: null
+  malignant_ascites: null
+  mitoses_per_10hpf: null
+  tumor_size_cm: null
+  presentation: []
+  syndrome: DICER1 (germline c.3427_3428del)
+  surgery: null
+  chemotherapy: null
+  chemo_setting: null
+  relapse: null
+  relapse_months: null
+  outcome: unknown
+  follow_up_months: null
+  notes: right ovary

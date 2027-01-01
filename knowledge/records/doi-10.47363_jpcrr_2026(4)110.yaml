@@ -1,0 +1,74 @@
+source_id: 10.47363/jpcrr/2026(4)110
+source_type: doi
+source_tier: peer_reviewed
+source_url: https://doi.org/10.47363/jpcrr/2026(4)110
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: https://srcpublishers.com/palliative-care-research-and-rep/article/download/7989/8331/31828
+abstract_source: null
+language: en
+pmid: null
+doi: 10.47363/jpcrr/2026(4)110
+pmcid: null
+title: 'Ovarian Malignancy During Pregnancy: A Case Report'
+journal: Journal of Palliative Care Research and Reports
+year: 2026
+first_author: Asghar S
+study_type: case_report
+tumor_site: ovary
+n_jgct_patients: 1
+age_range: 18 years
+alterations: []
+treatments:
+- regimen: Exploratory laparotomy with hysterotomy, total abdominal hysterectomy, bilateral salpingo-oophorectomy, infracolic omentectomy and ileal resection-anastomosis; chemotherapy mentioned but not described
+  setting: JGCT at 20+4 weeks of pregnancy, intraoperatively judged stage IV
+  n: 1
+  outcome: Not reported
+presentation:
+- abdominal pain
+- abdominal distension
+- constipation
+- ascites
+- pregnancy (20+4 weeks)
+- torsion
+key_findings:
+- An 18-year-old primigravida at 20+4 weeks presented (Services Hospital Lahore, Pakistan) with 8 days of abdominal pain and distension and 4 days of constipation; ultrasound showed a 15 cm solid-cystic adnexal mass with abdominopelvic ascites.
+- 'Laparotomy (hysterotomy followed by TAH, BSO, infracolic omentectomy and resection-anastomosis of the distal ileum) was performed for a malignant ovarian tumor judged stage IV: right ovarian tumor 18 x 20 cm with torsion, necrotic and friable, 4-5 liters of hemorrhagic ascites, deposits on mesentery, bladder, pouch of Douglas and omentum, granular liver with deposits, and mesenteric and para-aortic nodes up to 2.5 cm.'
+- 'Histology: sheets with follicle-like structures containing mucoid material, small cuboidal to polygonal cells with hyperchromatic nuclei, prominent infarction and more than 20 mitoses/10 HPF; inhibin and calretinin positive; 4 reactive lymph nodes; final diagnosis granulosa cell tumor, juvenile type, pT1.'
+- The authors state conservative surgery was not recommended because the tumor was stage IV and call for multidisciplinary management of granulosa cell tumors in pregnancy; the abstract says management was based on surgery and chemotherapy but no regimen, pregnancy outcome or follow-up is reported.
+relevance_to_jgct: JGCT presenting in mid-pregnancy with torsion, hemorrhagic ascites and apparent widespread intra-abdominal deposits, managed by radical surgery; staging is internally inconsistent (intraoperative stage IV vs pathological pT1).
+conflicts_with: []
+overlaps_with:
+- doi-10.18535_ijmsci_v13i.07.02
+superseded_by: null
+retracted: false
+notes: 'Internal inconsistency: the operation note calls the disease stage IV with metastatic deposits, whereas the pathology diagnosis is pT1 and the 4 sampled nodes were reactive; histological confirmation of the deposits is not reported. Same first author and hospital as doi-10.18535_ijmsci_v13i.07.02 (JGCT stage IV in pregnancy), very likely the same patient published twice. Chemotherapy is mentioned only in the abstract and introduction.'
+review_status: draft
+reviewed_by: null
+reviewed_on: null
+patients:
+- id: '1'
+  sex: F
+  age_years: 18
+  site: ovary
+  stage: IV (intraoperative); pT1 on pathology
+  stage_system: null
+  rupture: null
+  malignant_ascites: null
+  mitoses_per_10hpf: 20
+  tumor_size_cm: 20
+  presentation:
+  - pregnancy
+  - abdominal_pain
+  - abdominal_mass_or_distension
+  - ascites
+  - torsion
+  syndrome: null
+  surgery: radical
+  chemotherapy: mentioned, regimen not stated
+  chemo_setting: unknown
+  relapse: null
+  relapse_months: null
+  outcome: unknown
+  follow_up_months: null
+  notes: mitoses reported as >20/10 HPF; hemorrhagic ascites 4-5 L; hysterotomy at 20+4 weeks

@@ -1,0 +1,61 @@
+source_id: '43140096'
+source_type: pmid
+source_tier: peer_reviewed
+source_url: https://pubmed.ncbi.nlm.nih.gov/43140096/
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: PMC13839829
+abstract_source: null
+language: en
+pmid: '43140096'
+doi: 10.1186/s12887-026-07958-1
+pmcid: PMC13839829
+title: 'A tertiary pediatric center''s experience of ovarian juvenile granulosa cell tumor: a retrospective cohort.'
+journal: BMC pediatrics
+year: 2026
+first_author: Taher H
+study_type: cohort
+tumor_site: ovary
+n_jgct_patients: 12
+age_range: 7 months to 15 years (median 4 years)
+alterations: []
+treatments:
+- regimen: Oophorectomy with peritoneal fluid sampling (no tube excision, omentectomy, nodal sampling or contralateral biopsy)
+  setting: FIGO IA, premenarchal
+  n: 10
+  outcome: all alive without recurrence at minimum 3 years follow-up
+- regimen: Cystectomy (ovarian-sparing)
+  setting: FIGO IA
+  n: 1
+  outcome: alive without recurrence
+- regimen: Left oophorectomy at an outside center, no adjuvant chemotherapy; at recurrence second operation then chemotherapy (regimen not stated)
+  setting: FIGO IC2 (intraoperative capsule opening), postmenarchal 15-year-old; recurrence FIGO III at 12 months
+  n: 1
+  outcome: died of disease 6 months after referral (about 18 months after initial operation)
+presentation:
+- precocious puberty (10 of 11 premenarchal)
+- suprapubic hair (10)
+- breast enlargement (7)
+- intra-abdominal mass (2)
+- abdominal pain
+- clitoral hypertrophy (1)
+- abdominal swelling
+key_findings:
+- 'Consecutive retrospective cohort from a tertiary pediatric hospital (Cairo University ethics approval), 2010-2022: 15 JGCT patients presented, 3 excluded for missing staging data, leaving 12; median age 4 years (7 months to 15 years); pathology centrally reviewed.'
+- Eleven were premenarchal; 10 of these presented with precocious puberty (suprapubic hair 10, breast enlargement 7, clitoral hypertrophy 1) and one with abdominal swelling. Laterality left 8, right 4. Tumor sizes ranged from 2 x 2.6 cm to 27 x 17 cm.
+- All 11 patients treated primarily at the center had FIGO stage IA disease with grossly intact capsules; 10 had oophorectomy with peritoneal fluid sampling and 1 cystectomy; none received chemotherapy and all remained alive without recurrence after a minimum follow-up of 3 years (some followed 4, 5 and 8 years).
+- The one postmenarchal 15-year-old had left oophorectomy elsewhere with the capsule opened intraoperatively (FIGO IC2), received no chemotherapy, and was referred 12 months later with FIGO III recurrence (right adnexal mass, bilateral lymph node involvement); she received chemotherapy after a second operation and died of disease 6 months after referral. CA-125 was high in her and normal in the other tested 15-year-old.
+- Serum or urine estrogen was measured in 9 patients and elevated in all of them; inhibin B and Mullerian inhibiting hormone were not available in the records. Inhibin IHC was positive in all 11 tested and calretinin in all 8 tested; mitoses were recorded only descriptively (minimal, mild, moderate).
+- Two patients with tumors larger than 10 cm and intact capsules had favorable outcomes.
+- 3-year restricted mean OS 2.88 years (95% CI 2.64-3.11) and RFS 2.83 years (95% CI 2.52-3.15); 5-year RMST 4.71 (OS) and 4.67 (RFS); 8-year 7.46 and 7.42.
+- Four of the 11 premenarchal patients reached menarche during follow-up (one 15-year-old premenarchal patient started cycles 2 months after surgery; three by parental phone report).
+- Authors present this as the first JGCT series with IHC from a North African country and conclude that prognosis is driven mainly by stage, with early-stage disease managed conservatively by pediatric surgeons.
+relevance_to_jgct: 'Single-center Egyptian pediatric cohort of 12 ovarian JGCT: all 11 premenarchal FIGO IA cases cured by surgery alone, while the one postmenarchal IC2 case (capsule opened, no adjuvant therapy) recurred at 12 months and died.'
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: Full text read in PMC (BMC Pediatrics, OA). No patient-level table; only the fatal case is described individually, so no patients block was written (a block of only that case would bias pooled analyses). Abstract says all 11 stage IA cases had minimum follow-up of 3 years and the methods say follow-up was 3-8 years. The Discussion's figures from the international registry (70 patients, stage-specific EFS/OS) and from Ndhlovu et al. are the authors' citations, not findings of this cohort. No overlap found with the Alexandria SIOP 2017 series (url-a3204c897af7), a different institution.
+review_status: draft
+reviewed_by: null
+reviewed_on: null

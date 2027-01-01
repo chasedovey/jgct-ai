@@ -1,0 +1,70 @@
+source_id: 10.1210/jendso/bvag227.744
+source_type: doi
+source_tier: conference_abstract
+source_url: https://doi.org/10.1210/jendso/bvag227.744
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: PMC13927456
+abstract_source: null
+language: en
+pmid: null
+doi: 10.1210/jendso/bvag227.744
+pmcid: PMC13927456
+title: 'SAT-235: An Abdominal Mass Causing Precocious Puberty: Uncovering A Rare Granulosa Cell Tumor in A 4-Year-Old'
+journal: Journal of the Endocrine Society (ENDO 2026 abstracts, Suppl 1)
+year: 2026
+first_author: Rios GG
+study_type: case_report
+tumor_site: ovary
+n_jgct_patients: 1
+age_range: 4 years
+alterations: []
+treatments:
+- regimen: Left ovarian mass resection with left salpingo-oophorectomy and excision of a right adnexal cyst
+  setting: ovarian JGCT with peripheral precocious puberty; stage not reported
+  n: 1
+  outcome: Transient postoperative breakthrough vaginal bleeding that resolved spontaneously; ongoing endocrinology and oncology follow-up
+presentation:
+- premature thelarche
+- vaginal discharge
+- growth acceleration (height velocity 13.6 cm/yr)
+- abdominal enlargement and weight gain
+- palpable abdominopelvic mass
+key_findings:
+- A previously healthy 4-year-old girl had premature thelarche, vaginal discharge, growth acceleration (height velocity 13.6 cm/yr) and abdominal enlargement with about 10 pounds weight gain over nine months; a firm mass extended from the pelvis to the upper abdomen.
+- Pelvic MRI showed an 8.4 x 18.4 x 15.3 cm multiloculated multicystic mass.
+- Estradiol 214 pg/mL (<20), FSH <0.03 mIU/mL, LH <0.04 mIU/mL and inhibin B 3,135 pg/mL (<=182), consistent with peripheral estrogen excess; thyroid tests, morning cortisol, testosterone and beta-hCG were normal.
+- She had left ovarian mass resection with left salpingo-oophorectomy and excision of a right adnexal cyst; histopathology was suggestive of JGCT; transient postoperative breakthrough vaginal bleeding resolved spontaneously.
+- The authors stress pelvic imaging in rapid-onset precocious puberty with high estradiol and suppressed gonadotropins.
+relevance_to_jgct: Complete meeting abstract of a very large JGCT (18 cm) causing peripheral precocious puberty with markedly raised inhibin B in a 4-year-old.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: Complete ENDO 2026 meeting abstract (poster SAT-235, 13 June 2026) read in full from the Europe PMC full-text XML of PMC13927456; the abstract is the whole publication. Stage, tumour rupture and follow-up length not reported.
+review_status: draft
+reviewed_by: null
+reviewed_on: null
+patients:
+- id: '1'
+  sex: F
+  age_years: 4
+  site: ovary
+  stage: null
+  stage_system: null
+  rupture: null
+  malignant_ascites: null
+  mitoses_per_10hpf: null
+  tumor_size_cm: 18.4
+  presentation:
+  - precocious_puberty
+  - abdominal_mass_or_distension
+  syndrome: null
+  surgery: unilateral_salpingo-oophorectomy
+  chemotherapy: null
+  chemo_setting: unknown
+  relapse: null
+  relapse_months: null
+  outcome: unknown
+  follow_up_months: null
+  notes: estradiol 214 pg/mL; inhibin B 3135 pg/mL; MRI size

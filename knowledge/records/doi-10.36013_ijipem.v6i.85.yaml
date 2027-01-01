@@ -2,10 +2,10 @@ source_id: 10.36013/ijipem.v6i.85
 source_type: doi
 source_tier: other
 source_url: https://doi.org/10.36013/ijipem.v6i.85
-retrieved_on: '2026-10-31'
-evidence_basis: abstract
-full_text_source: null
-abstract_source: https://doi.org/10.36013/ijipem.v6i.85
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: https://www.ijipem.com/index.php/ijipem/article/download/85/60
+abstract_source: null
 language: en
 pmid: null
 doi: 10.36013/ijipem.v6i.85
@@ -20,15 +20,22 @@ n_jgct_patients: 0
 age_range: 3 years
 alterations: []
 treatments: []
-presentation: []
+presentation:
+- vaginal bleeding
+- Tanner 3 breast development
+- right ovarian cyst 4.1 x 2.8 cm
 key_findings:
-- A 3-year-old with vaginal bleeding, breast development, low FSH, high estradiol and a right ovarian cyst was suspected of JGCT and underwent oophorectomy; cafe-au-lait macules appeared months later and polyostotic fibrous dysplasia was found, establishing McCune-Albright syndrome, so the oophorectomy had been unnecessary.
-relevance_to_jgct: McCune-Albright syndrome mimicking JGCT; a cause of avoidable oophorectomy.
+- A 3-year-old girl in Amarillo, Texas had vaginal bleeding and Tanner 3 breast development, with a prior episode of bleeding, breast budding and a right ovarian cyst at 5 months that shrank, and two fractures at 12 months.
+- Inhibin B was normal (15.6 pg/mL), FSH low (0.030 mIU/mL) and ultrasensitive estradiol high (159.1 pg/mL); pelvic MRI showed a 4.1 x 2.8 cm right ovarian cyst that raised suspicion of JGCT.
+- A subsequent MRI showed the cyst had decreased in size (largest follicle 1 cm) without solid enhancement or neoplastic features, suggesting ovarian response to hormonal stimulation; no ovarian surgery is described.
+- Months later cafe-au-lait macules appeared on the chest and right buttock; bone age was advanced and polyostotic fibrous dysplasia of both femurs and the right tibia was found, establishing McCune-Albright syndrome.
+- The authors cite a series in which half of nine girls with McCune-Albright syndrome underwent salpingo-oophorectomy for presumed ovarian tumor, and a study finding no Gs-alpha or FSHR mutations in juvenile or adult granulosa cell tumors.
+relevance_to_jgct: McCune-Albright syndrome mimicking JGCT in a toddler with peripheral precocious puberty and an ovarian cyst; normal inhibin B and cyst regression on repeat imaging pointed away from tumor.
 conflicts_with: []
 overlaps_with: []
 superseded_by: null
 retracted: false
-notes: Written from the abstract only; no open route to the full text was found. Replace with a full-text record when one can be read.
+notes: 'Upgraded 2027-01-01 from an abstract record after reading the journal PDF in full. Correction: the earlier abstract record stated that this girl underwent oophorectomy and that it had been unnecessary; the full text describes no oophorectomy (the cyst regressed on repeat MRI); the ''unnecessary oophorectomy'' statements refer to cited literature. The full text adds the normal inhibin B (15.6 pg/mL). No JGCT patient. PDF header reads ''V6, 2021''; year kept as in the DOI metadata (2020).'
 review_status: draft
 reviewed_by: null
 reviewed_on: null

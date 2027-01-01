@@ -405,3 +405,38 @@
   primary: true
   n: 18
   site: testis
+- record: pmid-43140096
+  label: Cairo 2026 (tertiary pediatric center, 2010-2022)
+  evidence_basis: full_text
+  group: cairo2026
+  primary: true
+  n: 12
+  site: ovary
+  stage_I: 12
+  stage_I_note: 11 IA, 1 IC2
+  followed: 12
+  relapses: 1
+  deaths_of_disease: 1
+  note: minimum follow-up 3 years for the 11 IA patients; the relapse and death were in the IC2 patient (capsule opened, no adjuvant chemotherapy)
+- record: doi-10.4102_sajo.v10i0.356
+  label: South Africa MEGCT-2016 guideline cohort 2026 (interim, 2020-2023)
+  evidence_basis: full_text
+  group: sa2026
+  primary: true
+  n: 6
+  site: ovary
+  followed: 6
+  relapses: 0
+  deaths_of_disease: 0
+  note: short follow-up (42-month interim analysis); 3 stage IC or above received four courses of PEb
+- record: doi-10.7860_jcdr_2020_45128.13955
+  label: Hatwal 2020 (three institutions, north India)
+  evidence_basis: full_text
+  group: hatwal2020
+  primary: true
+  n: 11
+  site: ovary
+  stage_I: 10
+  stage_I_note: 7 IA, 3 IC; 1 IIC
+  relapses: 0
+  note: follow-up duration not stated, so not used for relapse or death proportions; paper's staging and survival statements are internally inconsistent

@@ -31,7 +31,8 @@ key_findings:
 - Abstract states about 90% are diagnosed in FIGO I; FIGO II-IV have poor clinical outcome.
 relevance_to_jgct: Fertility-sparing surgery plus carboplatin/etoposide in stage III JGCT.
 conflicts_with: []
-overlaps_with: []
+overlaps_with:
+- doi-10.4172_2165-7920.1000542
 superseded_by: null
 retracted: false
 notes: Follow-up duration not in abstract. One patient may be the same as reported by Powell 2001 (pmid-11277661), who later recurred. Written from the abstract only (restored 2026-10-31 under the abstract rule); full text not obtainable by any open route.

@@ -1,0 +1,82 @@
+source_id: 10.4172/2165-7920.1000542
+source_type: doi
+source_tier: peer_reviewed
+source_url: https://doi.org/10.4172/2165-7920.1000542
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: https://www.omicsonline.org/open-access/multiple-successful-pregnancies-following-fertilitysparing-surgery-foradvanced-ovarian-cancer-2165-7920-1000542.pdf
+abstract_source: null
+language: en
+pmid: null
+doi: 10.4172/2165-7920.1000542
+pmcid: null
+title: Multiple Successful Pregnancies Following Fertility-Sparing Surgery for Advanced Ovarian Cancer
+journal: Journal of Clinical Case Reports
+year: 2015
+first_author: Powell JL
+study_type: case_report
+tumor_site: ovary
+n_jgct_patients: 1
+age_range: 17 years at diagnosis (1995)
+alterations: []
+treatments:
+- regimen: Right salpingo-oophorectomy, omentectomy, appendectomy, periaortic lymphadenectomy, debulking of all gross tumor (uterus, left tube and ovary preserved) then carboplatin 400 mg/m2 day 1 + etoposide 120 mg/m2 days 1-3 every 4 weeks x6
+  setting: FIGO IIIC primary
+  n: 1
+  outcome: markers normal for 1 year; recurrence in liver and near spleen 13 months after completing chemotherapy
+- regimen: Excision of liver and splenic masses then bleomycin 30 units + paclitaxel 175 mg/m2 monthly x6 (chosen on drug-resistance assays)
+  setting: first relapse (1996)
+  n: 1
+  outcome: markers normal for 17 years; three later pregnancies delivered
+- regimen: Left hepatic lobectomy, partial pancreatectomy, partial gastrectomy, cholecystectomy (all gross tumor removed) then paclitaxel + bleomycin x1 and paclitaxel + bleomycin + carboplatin AUC 6 x3
+  setting: second relapse 17 years after diagnosis
+  n: 1
+  outcome: markers normal, PET negative; doing well 3 years after last treatment; spontaneous pregnancy and healthy birth in 2014 with no tumor seen at cesarean
+presentation:
+- constipation
+- increasing abdominal girth
+- ascites (1500 mL)
+- 17 x 13 cm right adnexal mass
+key_findings:
+- A 17-year-old presented in 1995 with constipation and increasing abdominal girth; ultrasound showed ascites and a 17 x 13 cm complex right adnexal mass.
+- The right ovarian JGCT measured 17 x 13 x 7 cm (790 g) with 13 mitoses per 10 HPF; there were metastases on the right hemidiaphragm, left pericolic gutter, falciform ligament, omentum and appendix, positive ascitic cytology, and non-suspicious nodes; FIGO IIIC, optimally debulked.
+- CA-125 was 76 and total inhibin 12.0 at diagnosis; postoperative estrogen was normal. Carboplatin/etoposide x6 was given with the uterus, left tube and left ovary preserved.
+- Thirteen months after chemotherapy she relapsed with an 8.7 cm left hepatic lobe mass and a 4.5 cm mass by the spleen (CA-125 45, total inhibin 5.7); both were excised and she received bleomycin plus paclitaxel x6, after which markers stayed normal for 17 years.
+- She delivered a son in 2000 (after clomiphene; the infant had Cornelia de Lange syndrome, judged unrelated to chemotherapy) and fraternal twins in 2007 (after FSH/hCG), with no tumor seen at either cesarean.
+- Seventeen years after diagnosis she relapsed in the left liver lobe (8.8 cm and 4.0 cm), pancreatic tail and gastric antrum, with inhibin B 1936.2 and inhibin A 16.8; the resected recurrence had taken on the appearance of an adult granulosa cell tumor (Call-Exner bodies, nuclear grooves, inhibin positive).
+- After complete resection and four cycles of paclitaxel/bleomycin(/carboplatin) markers normalized and PET was negative; she conceived spontaneously in 2014 and delivered a healthy girl in December 2014, with no tumor at cesarean; doing well three years after last treatment.
+- The authors argue that in selected teenagers with advanced JGCT the uninvolved uterus, tube and contralateral ovary can be preserved without compromising survival, while noting total hysterectomy with bilateral salpingo-oophorectomy is standard; they tabulate published chemotherapy regimens for GCT (secondhand).
+relevance_to_jgct: Latest update of a single stage IIIC ovarian JGCT with relapse at 13 months and again after 17 years (with adult-type morphology at late relapse), long-term survival and four children after fertility-sparing surgery.
+conflicts_with: []
+overlaps_with:
+- pmid-11277661
+- pmid-24656706
+- pmid-9038278
+superseded_by: null
+retracted: false
+notes: Same patient as Powell 2001 (pmid-11277661, first relapse and first pregnancy), Powell 2014 (pmid-24656706, which reported 2 pregnancies and 3 children; this 2015 report adds a spontaneous fourth birth in December 2014) and very likely one of the two teenagers in Powell 1997 (pmid-9038278). The abstract says the first recurrence was at 18 months (from diagnosis); the text says 13 months after completing chemotherapy. Late-relapse morphology resembling adult GCT was reported without molecular testing.
+review_status: draft
+reviewed_by: null
+reviewed_on: null
+patients:
+- id: '1'
+  sex: F
+  age_years: 17
+  site: ovary
+  stage: IIIC
+  stage_system: FIGO
+  rupture: unknown
+  malignant_ascites: true
+  mitoses_per_10hpf: 13
+  tumor_size_cm: 17
+  presentation:
+  - abdominal_mass_or_distension
+  - ascites
+  surgery: unilateral_salpingo-oophorectomy
+  chemotherapy: carboplatin + etoposide x6; at relapse bleomycin + paclitaxel x6; at second relapse paclitaxel/bleomycin +/- carboplatin x4
+  chemo_setting: adjuvant
+  relapse: true
+  relapse_months: 18
+  outcome: NED
+  follow_up_months: null
+  notes: Relapses at 18 months from diagnosis (liver, spleen) and about 17 years (liver, pancreas, stomach); alive without evidence of disease about 3 years after last treatment; four children

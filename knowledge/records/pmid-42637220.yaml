@@ -1,0 +1,49 @@
+source_id: '42637220'
+source_type: pmid
+source_tier: peer_reviewed
+source_url: https://pubmed.ncbi.nlm.nih.gov/42637220/
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: PMC13775174
+abstract_source: null
+language: en
+pmid: '42637220'
+doi: 10.1016/j.jpag.2026.08.012
+pmcid: PMC13775174
+title: Pediatric and Adolescent Gynecological Tumors and Associated Predisposition Syndromes.
+journal: Journal of pediatric and adolescent gynecology
+year: 2026
+first_author: Turner JT
+study_type: review
+tumor_site: ovary
+n_jgct_patients: null
+age_range: null
+alterations:
+- gene: IDH1
+  alteration: post-zygotic (mosaic) variants in Ollier disease / Maffucci syndrome
+  frequency: JGCT in 0-8% of Ollier disease and 3.5-6% of Maffucci syndrome (review table)
+  notes: IDH1 or IDH2
+- gene: DICER1
+  alteration: germline DICER1 syndrome
+  frequency: null
+  notes: Authors state ovarian JGCT were thought to be DICER1-associated but most such tumors were reclassified as SLCT or gynandroblastoma on more sophisticated review
+treatments: []
+presentation: []
+key_findings:
+- Narrative review (literature from 1982 on, expert communication and personal experience) of predisposition syndromes behind gynecological tumors from infancy to young adulthood.
+- Table 2 lists juvenile granulosa cell tumor in the differential diagnosis of syndrome-associated tumors with Ollier disease/Maffucci syndrome (mosaic IDH1 or IDH2) as its associated syndrome.
+- Less than 10% of individuals with Ollier disease or Maffucci syndrome develop gonadal tumors; JGCT has been reported with both, more commonly with Ollier disease, and the majority of JGCT arise before 20 years of age.
+- Table 1 gives JGCT frequency 0-8% with mean age at diagnosis 11.4 years (range 0-36) in Ollier disease and 3.5-6% with mean age 17.8 years (range 11-33) in Maffucci syndrome.
+- The authors state that ovarian JGCT were thought to be associated with DICER1 syndrome but that on more sophisticated review most of these tumors have been reclassified as Sertoli-Leydig cell tumor or gynandroblastoma.
+- Surveillance listed for Ollier/Maffucci (Table 5) is whole-body MRI, brain MRI and targeted MRI for enchondromas and vascular anomalies; no ovarian or pelvic imaging schedule is listed for these syndromes.
+- Peutz-Jeghers surveillance includes an annual examination for precocious puberty in females from childhood (at least age 8 years) (Table 5), in the context of sex cord tumors with annular tubules.
+- 'Practical guidance: consider somatic tumor panel testing and referral to cancer genetics for pediatric and adolescent gynecological tumors, guided by the criteria in Table 4 (tumor type, early age, bilateral/multifocal disease, multiple primaries, congenital anomalies, cutaneous findings including vascular malformations, family history).'
+relevance_to_jgct: Review naming Ollier disease/Maffucci syndrome as the predisposition syndrome for pediatric JGCT, with frequency and age ranges, and stating that most apparently DICER1-associated JGCT were reclassified as SLCT or gynandroblastoma.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: Full text read in PMC (PMC13775174); supplementary tables not read. Frequencies and ages are the authors' literature summary and are not traceable to individual cohorts in the text. The statement that Table 5 lists no ovarian imaging for Ollier/Maffucci is what the table shows, not an explicit recommendation by the authors.
+review_status: draft
+reviewed_by: null
+reviewed_on: null

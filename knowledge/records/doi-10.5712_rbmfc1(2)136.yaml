@@ -1,0 +1,61 @@
+source_id: 10.5712/rbmfc1(2)136
+source_type: doi
+source_tier: peer_reviewed
+source_url: https://doi.org/10.5712/rbmfc1(2)136
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: https://rbmfc.org.br/rbmfc/article/download/136/100
+abstract_source: null
+language: pt
+pmid: null
+doi: 10.5712/rbmfc1(2)136
+pmcid: null
+title: Tumor de Celulas da Granulosa Juvenil - Relato de Caso em Atenção Primária
+journal: Revista Brasileira de Medicina de Família e Comunidade
+year: 2004
+first_author: Arruda JS
+study_type: case_report
+tumor_site: ovary
+n_jgct_patients: 1
+age_range: 2 years 4 months
+alterations: []
+treatments:
+- regimen: Left oophorectomy (September 2003) followed by cycles of chemotherapy (regimen not stated)
+  setting: stage not established (authors infer FIGO II-IV because chemotherapy was given)
+  n: 1
+  outcome: not reported
+presentation:
+- odorless leukorrhea / white vaginal discharge
+- bilateral breast buds (thelarche)
+- papules in the pubic region
+- diffuse abdominal pain
+- pelvic mass
+key_findings:
+- A girl aged 2 years 4 months seen in a Family Health (PSF) primary care unit in Porto Alegre, Brazil, in April 2003 had odorless leukorrhea, bilateral breast buds and pubic papules; diaper-area erythema and heavy leukorrhea for at least 2 months had been treated repeatedly as candidiasis.
+- LH 0.09 and FSH 0.1 (units not stated); vaginal secretion positive for fungi; bone-age X-ray and ultrasound were initially not done.
+- Ultrasound found a pelvic mass reported as 5.7 x 4.4 x 5.4 mm; MRI (August 2003) a solid left ovarian lesion reported as 5 x 3.5 x 2.5 mm; Doppler (September 2003) a solid left ovarian lesion of 3 x 2.1 x 2 cm with neovascularization (dimensions and units as printed).
+- Left oophorectomy in September 2003, then cycles of chemotherapy; histology juvenile granulosa cell tumor.
+- The authors could not establish the stage because the referral center did not send counter-referral information; they infer from the chemotherapy that the disease was more advanced than stage I, and note the course was not benign as expected.
+- The case was used to illustrate diagnostic delay and failures of the referral/counter-referral system in primary care.
+relevance_to_jgct: Brazilian primary-care case of ovarian JGCT with peripheral precocious puberty in a toddler, illustrating diagnostic delay (discharge treated as candidiasis) and missing staging/outcome data.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: Portuguese-language report read in full from the journal PDF (OCR text with artifacts). Tumor dimensions in mm are likely typographical but are copied as printed. Chemotherapy regimen, stage and outcome not reported. Introduction cites the Borges 2002 Brazilian case (doi:10.1590/s0004-27302002000200014), a different patient.
+review_status: draft
+reviewed_by: null
+reviewed_on: null
+patients:
+- id: '1'
+  sex: F
+  age_years: 2.33
+  site: ovary
+  presentation:
+  - precocious_puberty
+  - abdominal_pain
+  surgery: oophorectomy
+  chemotherapy: cycles of chemotherapy, regimen not stated
+  chemo_setting: adjuvant
+  outcome: unknown
+  notes: left ovary; stage not established; LH 0.09, FSH 0.1

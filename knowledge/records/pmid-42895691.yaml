@@ -1,0 +1,38 @@
+source_id: '42895691'
+source_type: pmid
+source_tier: conference_abstract
+source_url: https://pubmed.ncbi.nlm.nih.gov/42895691/
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: https://abis-files.akdeniz.edu.tr/avesis/7edbd95e-f92e-46c8-8c98-5650dd0e24dd
+abstract_source: null
+language: en
+pmid: '42895691'
+doi: 10.1007/s10815-026-04045-3
+pmcid: null
+title: 'Selected abstracts from the 14th Congress of Turkish Foundation of Reproductive Medicine: Oral presentations [OP-01-OP-81].'
+journal: Journal of assisted reproduction and genetics
+year: 2026
+first_author: Evrüke İ (abstract OP-78)
+study_type: case_series
+tumor_site: ovary
+n_jgct_patients: 1
+age_range: 3 years (JGCT patient); 0-10 years whole series
+alterations: []
+treatments: []
+presentation:
+- peripheral precocious puberty
+- prepubertal vaginal bleeding
+key_findings:
+- 'Abstract OP-78 (Istanbul University): retrospective review of 41 girls aged 0-10 years with non-traumatic prepubertal vaginal bleeding (2017-2026); mean age at onset 6.9 +/- 2.4 years; 13 (31%) had a hormonal etiology.'
+- One three-year-old girl had a juvenile granulosa cell tumor of the ovary with peripheral precocious puberty.
+- Functional ovarian cysts (7 girls, estradiol 23-500 pg/mL, suppressed gonadotropins) were the commonest hormonal cause; the table lists 2 malignancies (mean age 2.5 +/- 0.5 years), the other being a vaginal yolk sac tumor.
+relevance_to_jgct: JGCT accounted for 1 of 41 cases of prepubertal vaginal bleeding in a Turkish tertiary series; gives the differential context (functional cysts far commoner).
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: Supplement read in full for JGCT content via a PDF copy on the Akdeniz University repository (signed URL truncated here); only abstract OP-78 mentions JGCT. No treatment or outcome for the JGCT patient.
+review_status: draft
+reviewed_by: null
+reviewed_on: null

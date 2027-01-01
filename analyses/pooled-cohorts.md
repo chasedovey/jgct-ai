@@ -21,8 +21,10 @@
 | Karalok 2015 (10 JGCT, Ankara) | 10 | 10/10 (100%) | 72 to 100% |
 | Istanbul 2022 (5 JGCT) | 5 | 5/5 (100%) | 57 to 100% |
 | SEER 2025 (34 JGCT, population database) † | 34 | 19/34 (56%) | 39 to 71% |
+| Cairo 2026 (tertiary pediatric center, 2010-2022) | 12 | 12/12 (100%) | 76 to 100% |
+| Hatwal 2020 (three institutions, north India) | 11 | 10/11 (91%) | 62 to 98% |
 
-Crude pooled, primary cohorts only: 370/428 (86%). Random-effects pooled: 87% (95% CI 73 to 95%), I² = 85%. OTST reports 81% without a count and is not in the pool.
+Crude pooled, primary cohorts only: 392/451 (87%). Random-effects pooled: 88% (95% CI 76 to 94%), I² = 83%. OTST reports 81% without a count and is not in the pool.
 
 ## Proportion relapsing (ovary, any stage, as each cohort defines follow-up)
 
@@ -40,8 +42,10 @@ Crude pooled, primary cohorts only: 370/428 (86%). Random-effects pooled: 87% (9
 | Karalok 2015 (10 JGCT, Ankara) | 10 | 0/10 (0%) | 0 to 28% |
 | Korean series (11 JGCT) | 11 | 0/11 (0%) | 0 to 26% |
 | Istanbul 2022 (5 JGCT) | 5 | 2/5 (40%) | 12 to 77% |
+| Cairo 2026 (tertiary pediatric center, 2010-2022) | 12 | 1/12 (8%) | 1 to 35% |
+| South Africa MEGCT-2016 guideline cohort 2026 (interim, 2020-2023) | 6 | 0/6 (0%) | 0 to 39% |
 
-Crude pooled, primary cohorts only: 39/345 (11%). Random-effects pooled: 13% (95% CI 9 to 20%), I² = 47%. The heterogeneity is real: cohorts differ in era, stage mix, follow-up and whether they are registries or single centers. The pooled figure is a description of the literature, not a risk for any patient.
+Crude pooled, primary cohorts only: 40/363 (11%). Random-effects pooled: 13% (95% CI 9 to 20%), I² = 39%. The heterogeneity is real: cohorts differ in era, stage mix, follow-up and whether they are registries or single centers. The pooled figure is a description of the literature, not a risk for any patient.
 
 ## Proportion dying of disease (ovary)
 
@@ -56,8 +60,10 @@ Crude pooled, primary cohorts only: 39/345 (11%). Random-effects pooled: 13% (95
 | Marino 2025 (30 JGCT, Monza, 1980-2024) † | 30 | 3/30 (10%) | 3 to 26% |
 | Ndhlovu 2021 (19 JGCT, Wuhan) † | 19 | 1/19 (5%) | 1 to 25% |
 | Istanbul 2022 (5 JGCT) | 5 | 0/5 (0%) | 0 to 43% |
+| Cairo 2026 (tertiary pediatric center, 2010-2022) | 12 | 1/12 (8%) | 1 to 35% |
+| South Africa MEGCT-2016 guideline cohort 2026 (interim, 2020-2023) | 6 | 0/6 (0%) | 0 to 39% |
 
-Crude pooled, primary cohorts only: 37/398 (9%). Random-effects pooled: 12% (95% CI 8 to 17%), I² = 40%.
+Crude pooled, primary cohorts only: 38/416 (9%). Random-effects pooled: 12% (95% CI 8 to 16%), I² = 26%.
 
 ## Mitotic index and relapse
 
@@ -112,4 +118,4 @@ No cohort reports a relapse or metastasis of testicular JGCT. The systematic rev
 
 ## Sources
 
-[pmid-6465418], [pmid-7149091], [pmid-3373268], [pmid-1300967], [pmid-9190974], [pmid-12805338], [pmid-12910419], [pmid-40272823], [pmid-40267023], [pmid-29037807], [doi-10.1200_jco.2020.38.15_suppl.6064], [pmid-26206391], [url-039c1963d955], [pmid-38259036], [pmid-21488154], [pmid-33583630], [pmid-34902562], [pmid-39561630], [pmid-33904645], [pmid-42706059], [doi-10.4103_2096-2924.255993], [pmid-25788847], [pmid-21998762], [pmid-33560080], [pmid-24606464], [pmid-36748172], [pmid-39863551], [pmid-41367860], [pmid-26076062], [pmid-32719989], [pmid-23733594], [pmid-9134041], [pmid-11696779], [pmid-8308995], [pmid-20850634], [pmid-36813116]
+[pmid-6465418], [pmid-7149091], [pmid-3373268], [pmid-1300967], [pmid-9190974], [pmid-12805338], [pmid-12910419], [pmid-40272823], [pmid-40267023], [pmid-29037807], [doi-10.1200_jco.2020.38.15_suppl.6064], [pmid-26206391], [url-039c1963d955], [pmid-38259036], [pmid-21488154], [pmid-33583630], [pmid-34902562], [pmid-39561630], [pmid-33904645], [pmid-42706059], [doi-10.4103_2096-2924.255993], [pmid-25788847], [pmid-21998762], [pmid-33560080], [pmid-24606464], [pmid-36748172], [pmid-39863551], [pmid-41367860], [pmid-26076062], [pmid-32719989], [pmid-23733594], [pmid-9134041], [pmid-11696779], [pmid-8308995], [pmid-20850634], [pmid-36813116], [pmid-43140096], [doi-10.4102_sajo.v10i0.356], [doi-10.7860_jcdr_2020_45128.13955]

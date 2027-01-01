@@ -1,0 +1,44 @@
+source_id: 10.48336/pcjq-ez91
+source_type: doi
+source_tier: thesis
+source_url: https://doi.org/10.48336/pcjq-ez91
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: https://memorial.scholaris.ca/server/api/core/bitstreams/79774d08-7d26-4652-992d-29b4f4ffd10b/content
+abstract_source: null
+language: en
+pmid: null
+doi: 10.48336/pcjq-ez91
+pmcid: null
+title: Genetic and endocrine factors influencing juvenile-onset granulosa cell tumourigenesis (PhD thesis)
+journal: Doctoral thesis, Memorial University of Newfoundland
+year: 2020
+first_author: Smith KN
+study_type: other
+tumor_site: ovary
+n_jgct_patients: null
+age_range: null
+alterations:
+- gene: Dhrs3
+  alteration: c.460-3C>T splice-site variant (mouse SWR strain germline, Gct1 interval)
+  frequency: null
+  notes: mouse strain variant, not a human tumour finding; functional role unproven
+treatments: []
+presentation: []
+key_findings:
+- 'These are mouse tumours: the thesis studies SWR/Bm inbred female mice, which spontaneously develop juvenile-onset granulosa cell tumours at puberty and are used as a model of human JGCT; no human JGCT samples were analysed.'
+- Fine mapping narrowed the Gct1 driver locus on distal mouse chromosome 4 to 1.65 Mb containing 18 unique annotated genes/transcripts; next-generation sequencing and copy-number analysis found a splice-site variant c.460-3C>T in Dhrs3 predicted to be highly pathogenic, but functional tests (TNF, retinol, retinoic acid at puberty) did not initiate tumours in SWR or tumour-resistant mice.
+- The mouse Gct1 interval is orthologous to human chromosome 1p36.21-22; only Dhrs3, Vps13d, Tnfrsf1b and Tnfrsf8 are conserved between mouse and human in the interval (author's analysis, no human tumour data).
+- 'Deleting the androgen receptor from granulosa cells (Amhr2-cre) abolished androgen-induced tumours: 0/13 DHEA-treated and 0/19 testosterone-treated AR-negative mice developed tumours versus 8/45 (17.8%) and 9/34 (26.5%) AR-positive mice; the author concludes AR is required for tumour initiation and shares identity with the Gct4 locus.'
+- SWR mice carrying one engineered Foxl2 allele (Foxl2 haploinsufficiency) were resistant to androgen-induced tumours (0/60 with DHEA, 0/23 with testosterone); this prevented the planned lineage-tracing of the tumour cell of origin.
+- No Foxl2 coding-sequence differences were found between SWR and SJL strain DNA or the reference genome, and no variant at the site analogous to human FOXL2 c.402C>G was found in DHEA-induced mouse tumours.
+- 'The author proposes a two-stage model: susceptibility established in the fetal ovary by Gct1 and normal Foxl2 dosage, and initiation at puberty by androgen signalling through AR.'
+relevance_to_jgct: Basic science in a mouse model of juvenile-type granulosa cell tumour (mouse tumours, not patients); suggests androgen receptor signalling and a chromosome 1p36-orthologous locus as candidate pathways to test in human JGCT, which remains untested in patients.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: 'Doctoral thesis (no thesis value in source_type/study_type/source_tier; recorded as doi / other / other). Supervisor A. Dorward. Downloaded PDF (about 400 pages) read this run: abstract, table of contents, chapter 2 results tables 2.14-2.16 and section 2.4.4 (mouse vs human Gct1 interval), chapter 3 results on tumour frequency (Table 3.10), chapter 4 results (Tables 4.5, 4.6, section 4.3.3 Foxl2 sequencing), chapter 5 overall summary and chapter 6 future directions. General introduction (chapter 1, literature review on human GCT) not used for findings. research.library.mun.ca served an anti-bot page; the Scholaris bitstream served the PDF.'
+review_status: draft
+reviewed_by: null
+reviewed_on: null

@@ -37,7 +37,8 @@ key_findings:
 - Described as the second report of a patient with advanced JGCT becoming pregnant after apparently successful chemotherapy.
 relevance_to_jgct: Fertility-sparing management of stage IIIC JGCT with salvage after hepatic/perisplenic recurrence and later pregnancy.
 conflicts_with: []
-overlaps_with: []
+overlaps_with:
+- doi-10.4172_2165-7920.1000542
 superseded_by: null
 retracted: false
 notes: Same first author and institution as pmid-9038278 (two teenagers with stage III JGCT treated with carboplatin/etoposide); this patient may be one of those two. Do not double count. Written from the abstract only (restored 2026-10-31 under the abstract rule); full text not obtainable by any open route.

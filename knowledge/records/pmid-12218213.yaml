@@ -2,10 +2,10 @@ source_id: '12218213'
 source_type: pmid
 source_tier: peer_reviewed
 source_url: https://pubmed.ncbi.nlm.nih.gov/12218213/
-retrieved_on: '2026-10-31'
-evidence_basis: abstract
-full_text_source: null
-abstract_source: https://pubmed.ncbi.nlm.nih.gov/12218213/
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: https://www.nature.com/articles/3880636.pdf?error=cookies_not_supported&code=1cb4a742-8088-4fd6-a7b5-46edc9d07ab1
+abstract_source: null
 language: en
 pmid: '12218213'
 doi: 10.1097/01.MP.0000024290.55261.14
@@ -17,30 +17,39 @@ first_author: Mayr D
 study_type: genomic
 tumor_site: ovary
 n_jgct_patients: 3
-age_range: null
+age_range: 16 to 78 years (whole series of 20 GCT; JGCT ages not given separately)
 alterations:
 - gene: chromosome 22
   alteration: monosomy 22
-  frequency: 8 of 18 GCT (40%) by FISH; losses in 35% by CGH
-  notes: series of 17 adult and 3 juvenile tumors
+  frequency: 8 of 18 GCT by FISH (40% in abstract, 44% in results); in 1 of 3 JGCT (Case 19)
+  notes: series of 17 adult and 3 juvenile GCT
 - gene: chromosome 12
   alteration: trisomy 12
-  frequency: 5 of 20 (25%) by FISH; gains in 33% by CGH
+  frequency: 5 of 20 GCT (25%) by FISH; in 1 of 3 JGCT (Case 19)
+  notes: authors saw no association of trisomy 12 with the juvenile type, unlike Halperin et al.
+- gene: chromosome X
+  alteration: monosomy X
+  frequency: 2 of 20 GCT (10%) by FISH; in 1 of 3 JGCT (Case 19)
   notes: null
 - gene: chromosome 14
   alteration: gain
-  frequency: 33% by CGH
+  frequency: 6 cases (33%) by CGH; 14q gain in JGCT Case 19
   notes: null
 treatments: []
 presentation: []
 key_findings:
-- 'CGH, FISH, DNA cytometry and immunohistochemistry on 20 granulosa cell tumors (17 adult, 3 juvenile): 80% diploid; monosomy 22 in 40%, trisomy 12 in 25%, monosomy X in 10% by FISH; gains of 12 and 14 and loss of 22 by CGH; inhibin in 100% and p53 in 95%; Ki67 0 to 61%; none of the findings carried prognostic information.'
-relevance_to_jgct: Cytogenetic pattern of granulosa cell tumors with 3 JGCT; monosomy 22 commoner than trisomy 12.
+- 'Archival series of 20 ovarian granulosa cell tumours from one Munich institution (surgery 1985-2000): 17 adult type and 3 juvenile type (Cases 13, 19, 20); age range 16-78 years, mean 53.4 years; FIGO Ia 11, Ic 4, IIIc 5.'
+- Methods combined CGH, FISH (chromosomes 12, 17, 22, X), image DNA cytometry and immunohistochemistry (inhibin, p53, Ki67).
+- 'Whole series: 16 of 20 diploid; 4 nondiploid (3 adult, 1 juvenile). FISH: monosomy 22 in 8 of 18, trisomy 12 in 5 of 20, monosomy X in 2 of 20, monosomy 17 in 1. CGH changes in 75%. Inhibin in all; p53 in 18 of 19; Ki67 index 0-61%.'
+- 'Juvenile GCT: two of three (Cases 13 and 20) had Ki67 indices of 8% and 17% and moderate p53 accumulation (60% each), were diploid and showed no changes by FISH or CGH.'
+- The third JGCT (Case 19) had a Ki67 index of 61% (the highest in the series) and strong p53 expression, was DNA aneuploid, and showed monosomy X, trisomy 12 and monosomy 22 by FISH, with CGH losses of 4, 5, 9p, 13q, 16 and 22q and gains of 8p, 12, 14q and 15q.
+- Follow-up was complete for 15 cases (13 adult, 2 juvenile); four adult patients died of disease. Neither ploidy, p53, Ki67, nor the number or type of cytogenetic aberrations had prognostic significance for adult or juvenile GCT.
+relevance_to_jgct: 'Cytogenetics of 3 JGCT: two genomically quiet and diploid, one aneuploid with many whole-chromosome changes including trisomy 12 and monosomy 22; no link of trisomy 12 to the juvenile type in this series.'
 conflicts_with: []
 overlaps_with: []
 superseded_by: null
 retracted: false
-notes: Written from the abstract only; no open route to the full text was found. Replace with a full-text record when one can be read.
+notes: 'Upgraded from an abstract record: full text adds per-case JGCT cytogenetics (Table 1) and the JGCT subsection. Abstract gives monosomy 22 as 8/18 (40%); results text gives 44%. Ages of the JGCT patients are not reported separately. Journal issue is dated 2001 on the article and 2002 in PubMed.'
 review_status: draft
 reviewed_by: null
 reviewed_on: null

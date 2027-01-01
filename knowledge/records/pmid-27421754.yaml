@@ -1,0 +1,38 @@
+source_id: '27421754'
+source_type: pmid
+source_tier: peer_reviewed
+source_url: https://pubmed.ncbi.nlm.nih.gov/27421754/
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: https://web.archive.org/web/20260517152505if_/https://repository.ubn.ru.nl/bitstream/handle/2066/170916/170916.pdf
+abstract_source: null
+language: en
+pmid: '27421754'
+doi: 10.1016/j.ygyno.2016.07.096
+pmcid: null
+title: 'Adnexal masses in children, adolescents and women of reproductive age in the Netherlands: A nationwide population-based cohort study'
+journal: Gynecologic oncology
+year: 2016
+first_author: Hermans AJ
+study_type: registry
+tumor_site: ovary
+n_jgct_patients: 43
+age_range: 0-39 years (cohort); JGCT ages not reported
+alterations: []
+treatments: []
+presentation: []
+key_findings:
+- 'Nationwide Dutch pathology registry (PALGA) study of ovarian histology reports: girls and women under 21 from January 1991 to July 2014 and women aged 21-39 from January 2011 to December 2013; 11,595 patients with an adnexal mass were included.'
+- 'Table 1: 264 sex cord-stromal tumours (2.3% of all adnexal masses): fibroma/thecoma 168, Sertoli-Leydig cell tumour 23, juvenile-type granulosa cell tumour 43 (16.3% of sex cord-stromal tumours), adult-type granulosa cell tumour 7, granulosa cell tumour NOS 13, gynandroblastoma 1, malignant sex cord-stromal tumour NOS 9.'
+- Sex cord-stromal tumours represented a significant part of adnexal tumours in girls aged 1-8 years (Figure 3); ages, stage, treatment and outcome of the JGCT cases are not reported separately.
+- A (borderline) malignancy was found in 898 (7.7%) patients; the proportion of malignancy was highest in premenarchal girls. Malignant tumour incidence in girls under 13 ranged from 0.04 to 0.85 per 100,000 per year.
+- Oophorectomy or salpingo-oophorectomy was performed in 72.2% of borderline/malignant masses and 32.8% of benign masses; data on procedures were missing in 17%.
+relevance_to_jgct: 'Population-based denominator: 43 juvenile-type granulosa cell tumours among 11,595 adnexal masses in Dutch girls and young women (two different time windows by age), outnumbering adult-type GCT 43 to 7 in this age range.'
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: 'The two age groups were sampled over different periods (under 21: 1991-2014; 21-39: 2011-2013), so the JGCT count is not a single-period incidence; the paper does not give JGCT counts by age group. Full text read via Internet Archive snapshot of the Radboud repository PDF (the repository itself returned 403). Dutch JGCT patients in other PALGA-based or Princess Maxima series may overlap.'
+review_status: draft
+reviewed_by: null
+reviewed_on: null

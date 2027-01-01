@@ -2,10 +2,10 @@ source_id: '21256631'
 source_type: pmid
 source_tier: peer_reviewed
 source_url: https://pubmed.ncbi.nlm.nih.gov/21256631/
-retrieved_on: '2026-10-31'
-evidence_basis: abstract
-full_text_source: null
-abstract_source: https://pubmed.ncbi.nlm.nih.gov/21256631/
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: https://web.archive.org/web/20240222010250if_/https://scielo.isciii.es/pdf/aue/v35n2/original7.pdf
+abstract_source: null
 language: es
 pmid: '21256631'
 doi: 10.1016/j.acuro.2010.09.005
@@ -17,23 +17,50 @@ first_author: Bujons A
 study_type: case_series
 tumor_site: testis
 n_jgct_patients: 1
-age_range: null
+age_range: 10 years (the JGCT case); series 2-13 years
 alterations: []
 treatments:
-- regimen: Tumorectomy (testis-sparing)
-  setting: juvenile granulosa tumour in a child under 13, Spain
+- regimen: Inguinal exploration and tumorectomy (testis-sparing); no further treatment
+  setting: testicular JGCT, AFP and beta-hCG negative
   n: 1
-  outcome: Not individually stated
-presentation: []
+  outcome: no local recurrence at 60 months of follow-up
+presentation:
+- scrotal mass
 key_findings:
-- 'Fifteen testicular tumours in children 13 or under (1984 to 2008, Spain): 11 treated by tumourectomy including one juvenile granulosa tumour, and 4 radical orchiectomies for malignant tumours; benign tumours outnumbered malignant, and conservative surgery is advised when markers are negative.'
-relevance_to_jgct: Testis-sparing tumourectomy for a juvenile granulosa tumour.
+- Single-centre review (Fundació Puigvert, Barcelona) of 15 testicular tumours in prepubertal children aged 13 or under, January 1984 to December 2008; mean age 8 years (range 2-13); 80% (12/15) presented with testicular enlargement and a palpable mass.
+- There were 4 radical orchiectomies (27%) and 11 tumorectomies (73%); the one juvenile granulosa cell tumour was treated by tumorectomy.
+- 'Table 1: the JGCT patient (case 2) was 10 years old, had negative AFP and beta-hCG, presented with a scrotal mass, underwent tumorectomy and had no local recurrence at 60 months of follow-up.'
+- The authors group JGCT with benign lesions in their series (it accounts for 10% of the benign-category tumours in their Figure 4) and list it among stromal tumours with Leydig and Sertoli cell tumours.
+- After a mean follow-up of 145 months all patients were disease-free without recurrence (the boy with metastatic mixed germ cell tumour lost to follow-up after 48 months).
+- The authors conclude that benign tumours predominate before puberty and that with a palpable mass and negative markers tumorectomy can be considered, provided the lesion is completely excised to avoid recurrence.
+relevance_to_jgct: Adds one testicular JGCT in a 10-year-old (unusually old for testicular JGCT) managed by testis-sparing tumorectomy without recurrence at 5 years.
 conflicts_with: []
 overlaps_with:
 - pmid-21040368
 superseded_by: null
 retracted: false
-notes: Written from the abstract only; no open route to the full text was found. Replace with a full-text record when one can be read.
+notes: Upgraded 2027-01-01 from an abstract-only record after reading the Spanish full text (SciELO España PDF via Internet Archive snapshot; SciELO itself was under maintenance). One sentence in the Results lists the JGCT among the results of the inguinal explorations alongside malignant tumours, but the abstract and Table 1 both give tumorectomy. English translation published as doi:10.1016/s2173-5786(11)70026-9 (same article). Same authors and institution as pmid-21040368; the JGCT is likely the same patient.
 review_status: draft
 reviewed_by: null
 reviewed_on: null
+patients:
+- id: '2'
+  sex: M
+  age_years: 10
+  site: testis
+  stage: null
+  stage_system: null
+  rupture: null
+  malignant_ascites: null
+  mitoses_per_10hpf: null
+  tumor_size_cm: null
+  presentation:
+  - scrotal_mass
+  surgery: testis_sparing
+  chemotherapy: none
+  chemo_setting: none
+  relapse: false
+  relapse_months: null
+  outcome: NED
+  follow_up_months: 60
+  notes: AFP and beta-hCG negative; case number 2 in Table 1

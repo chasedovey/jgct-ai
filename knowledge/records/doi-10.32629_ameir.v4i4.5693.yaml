@@ -1,0 +1,69 @@
+source_id: 10.32629/ameir.v4i4.5693
+source_type: doi
+source_tier: peer_reviewed
+source_url: https://doi.org/10.32629/ameir.v4i4.5693
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: https://en.front-sci.com/index.php/ameir/article/view/5693/5962
+abstract_source: null
+language: en
+pmid: null
+doi: 10.32629/ameir.v4i4.5693
+pmcid: null
+title: Juvenile granulosa cell tumor in menopausal woman
+journal: Advances in Medicine and Engineering Interdisciplinary Research
+year: 2026
+first_author: Cortiñas Díez I
+study_type: case_report
+tumor_site: ovary
+n_jgct_patients: 1
+age_range: 58 years
+alterations: []
+treatments:
+- regimen: Laparotomy with hysterectomy, bilateral adnexectomy, peritoneal biopsies, omental biopsy and peritoneal lavage; no lymphadenectomy; no adjuvant therapy
+  setting: FIGO stage IA JGCT in a postmenopausal woman
+  n: 1
+  outcome: Asymptomatic with normal AMH and inhibin on follow-up (duration not stated)
+presentation:
+- abdominal distension
+- abdominal pain
+- pelvic mass
+key_findings:
+- A 58-year-old postmenopausal woman (Palencia, Spain) presented with abdominal distension and pain; she had no menstrual irregularities or bleeding; a torsed endocervical polyp was resected (atrophic-cystic polyp).
+- Ultrasound showed a 19.74 x 12.48 cm solid vascularized pelvic mass and CT a 19 x 14 x 13 cm predominantly solid, well-defined mass with necrotic/cystic areas; CA 125, CEA, CA 19-9 and HE4 were normal; endometrial aspiration biopsy was normal.
+- Hysterectomy with bilateral adnexectomy and staging biopsies removed a 1,920 g right ovarian tumor of 23 x 12 x 10 cm with smooth intact surface and solid, cystic, necrotic and hemorrhagic areas.
+- 'Histology: diffuse pattern with some cords and microcystic spaces containing eosinophilic material, medium-sized vesicular non-grooved slightly pleomorphic nuclei, 7-8 mitoses/10 HPF, extensive necrosis and hemorrhage; IHC CD99 and vimentin positive, inhibin and actin focally positive, AE1/AE3 and CD34 negative; Ki67 about 15-20%.'
+- A multidisciplinary committee staged the tumor FIGO IA (negative biopsies and cytology), omitted lymphadenectomy and gave no adjuvant therapy; the patient is asymptomatic with normal AMH and inhibin at follow-up.
+- The authors note JGCT over age 30 is about 3% of JGCT and that evidence for adult and older JGCT is extrapolated from mixed GCT series; AMH and inhibin were not measured preoperatively because JGCT was not suspected.
+relevance_to_jgct: Rare JGCT in a postmenopausal woman (58 years), stage IA, treated with surgery alone; FOXL2 status not tested.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: FOXL2 mutation testing was not performed, so adult-type GCT was excluded on morphology and IHC only. Follow-up length not stated. A Discussion sentence about "high-grade cervical cancer" appears to be a translation error. Statements on AKT1, GNAS and recurrence rates are the authors citing other studies.
+review_status: draft
+reviewed_by: null
+reviewed_on: null
+patients:
+- id: '1'
+  sex: F
+  age_years: 58
+  site: ovary
+  stage: IA
+  stage_system: FIGO
+  rupture: none
+  malignant_ascites: false
+  mitoses_per_10hpf: 8
+  tumor_size_cm: 23
+  presentation:
+  - abdominal_pain
+  - abdominal_mass_or_distension
+  syndrome: null
+  surgery: radical
+  chemotherapy: none
+  chemo_setting: none
+  relapse: false
+  relapse_months: null
+  outcome: NED
+  follow_up_months: null
+  notes: mitoses 7-8/10 HPF; Ki67 15-20%; 1920 g

@@ -1,0 +1,66 @@
+source_id: 10.1016/j.anpedi.2020.05.010
+source_type: doi
+source_tier: peer_reviewed
+source_url: https://doi.org/10.1016/j.anpedi.2020.05.010
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: https://www.analesdepediatria.org/es-tumor-celulas-granulosa-juvenil-neonatal-articulo-S1695403320301946
+abstract_source: null
+language: es
+pmid: null
+doi: 10.1016/j.anpedi.2020.05.010
+pmcid: null
+title: Tumor de células de la granulosa juvenil neonatal, una entidad infrecuente
+journal: Anales de Pediatría
+year: 2021
+first_author: Borrás Mullor B
+study_type: case_report
+tumor_site: testis
+n_jgct_patients: 1
+age_range: newborn; orchiectomy at 35 days of life
+alterations: []
+treatments:
+- regimen: Left radical orchiectomy at 35 days of life; no adjuvant therapy
+  setting: neonatal testicular JGCT confined to the testis
+  n: 1
+  outcome: satisfactory course; AFP normalized by 9 months of age
+presentation:
+- testicular asymmetry at birth with enlarged left testis
+- septa on scrotal transillumination
+- multicystic septated testicular lesion on ultrasound
+key_findings:
+- Newborn (Valencia, Spain) with normal prenatal ultrasounds had testicular asymmetry at birth with an enlarged left testis; transillumination showed septa within the scrotum.
+- Ultrasound showed a multicystic septated left testicular tumour; AFP was above 20,000 ng/mL and beta-hCG negative; differential diagnosis included cystic teratoma and yolk sac tumour.
+- Radical orchiectomy at 35 days of life; pathology showed a lesion confined to the testis with solid and follicular patterns lined by granulosa cells; IHC positive for vimentin, inhibin, CD99, CK AE1/AE3 and S-100.
+- Course was satisfactory, with AFP normalizing at nine months of age.
+- The authors state (citing others) that testicular JGCT usually presents as a painless scrotal mass, more often on the left, with no recurrences or metastases described, that orchiectomy is curative, and that some cases have urogenital malformations or sex-chromosome anomalies.
+relevance_to_jgct: Neonatal testicular JGCT with AFP above 20,000 ng/mL (physiologically high at that age) cured by orchiectomy; illustrates the cystic differential with teratoma and yolk sac tumour.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: Images in Paediatrics item (Vol 94 No 6, June 2021, pp 425-426; DOI registered 2020), read in full on the journal site (Spanish). Stage, tumour size and follow-up length beyond 9 months of age are not given.
+review_status: draft
+reviewed_by: null
+reviewed_on: null
+patients:
+- id: '1'
+  sex: M
+  age_years: 0
+  site: testis
+  stage: null
+  stage_system: null
+  rupture: null
+  malignant_ascites: null
+  mitoses_per_10hpf: null
+  tumor_size_cm: null
+  presentation:
+  - scrotal_mass
+  surgery: orchiectomy
+  chemotherapy: none
+  chemo_setting: none
+  relapse: false
+  relapse_months: null
+  outcome: NED
+  follow_up_months: null
+  notes: Orchiectomy at 35 days; AFP >20,000 ng/mL normalized by 9 months of age; left testis

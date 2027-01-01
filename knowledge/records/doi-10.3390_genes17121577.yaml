@@ -1,0 +1,44 @@
+source_id: 10.3390/genes17121577
+source_type: doi
+source_tier: peer_reviewed
+source_url: https://doi.org/10.3390/genes17121577
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: PMC13904738
+abstract_source: null
+language: en
+pmid: null
+doi: 10.3390/genes17121577
+pmcid: PMC13904738
+title: 'Clinical, Histopathological, Cytogenetic, and Germline Genetic Findings in Girls with Ovarian Tumors: A Retrospective Cohort Study'
+journal: Genes
+year: 2026
+first_author: Sosnowska-Sienkiewicz P
+study_type: cohort
+tumor_site: ovary
+n_jgct_patients: 5
+age_range: null
+alterations:
+- gene: CHEK2
+  alteration: germline heterozygous NM_007194.4:c.1100del p.(Thr367MetfsTer15), classified pathogenic
+  frequency: 1 JGCT patient (of 21 clinically selected patients with germline NGS)
+  notes: Authors state this does not establish CHEK2 as a predisposition gene for JGCT; relationship unproven
+treatments: []
+presentation: []
+key_findings:
+- 'Retrospective single-center cohort (Poznan University of Medical Sciences ethics approval) of 113 girls with ovarian tumors managed 2014-2025: 89 benign, 21 malignant, 2 borderline, 1 gonadoblastoma.'
+- Juvenile granulosa cell tumor accounted for 5 of 113 tumors (4.4%) and, with dysgerminoma (5, 4.4%), was the most frequent malignant histology; other sex cord-stromal malignancies were 1 SLCT with heterologous elements, 1 stromal tumor NOS and 1 unclassified sex cord-stromal tumor.
+- Germline NGS was done only in 21 patients selected for a family history of cancer; one JGCT patient carried a heterozygous CHEK2 c.1100del p.(Thr367MetfsTer15) variant classified pathogenic.
+- The authors state that the CHEK2 frameshift in JGCT does not establish CHEK2 as a predisposition gene for that subtype; it warrants counseling on established CHEK2-related risks, but its relationship to JGCT is unproven.
+- DICER1 pathogenic variants were found in three sex cord-stromal tumors (unclassified SCST, SLCT with heterologous elements, stromal tumor NOS), none of them JGCT.
+- Malignant/borderline tumors as a group (n=23) were larger (median 120 vs 77 mm), less often treated with fertility-sparing surgery (30.4% vs 81.1%) or laparoscopy, and more often reoperated (26.1% vs 9.0%) than non-malignant tumors; JGCT-specific clinical data are not given.
+- In the discussion the authors cite that JGCT is associated with postzygotic IDH1/IDH2 alterations in Ollier disease and Maffucci syndrome and somatic PI3K-AKT pathway alterations, whereas FOXL2 C134W characterizes the adult type.
+relevance_to_jgct: Polish pediatric ovarian tumor cohort in which JGCT was one of the two commonest malignancies (5/113) and one JGCT patient carried a germline pathogenic CHEK2 frameshift of unproven relevance.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: Read in full from Europe PMC (PMC13904738; ledger id epmc:PMC:PMC13904738; no PMID at time of reading). Supplementary tables not read. JGCT patients are not described individually (no age, stage or outcome per patient), so no patients block. The authors declare ChatGPT use in drafting text and scripts. A CHEK2 likely pathogenic variant in a JGCT was also reported by pmid-39773640 (Czech series); different institutions, no patient overlap suspected.
+review_status: draft
+reviewed_by: null
+reviewed_on: null

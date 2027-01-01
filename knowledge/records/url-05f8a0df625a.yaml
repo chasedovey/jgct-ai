@@ -1,0 +1,49 @@
+source_id: 05f8a0df625a
+source_type: url
+source_tier: thesis
+source_url: https://theses.fr/2006MON1T010
+retrieved_on: '2027-01-01'
+evidence_basis: abstract
+full_text_source: null
+abstract_source: https://theses.fr/api/v1/theses/these/2006MON1T010
+language: fr
+pmid: null
+doi: null
+pmcid: null
+title: 'Tumeurs juvéniles de la granulosa : analyse moléculaire de la Gαs et des gènes de la détermination gonadique (doctoral thesis)'
+journal: Doctoral thesis, Université Montpellier 1
+year: 2006
+first_author: Kalfa N
+study_type: genomic
+tumor_site: both
+n_jgct_patients: 46
+age_range: null
+alterations:
+- gene: GNAS
+  alteration: activating Gsα mutations R201H, R201C
+  frequency: 30% of tumours
+  notes: 'abstract: major prognostic factor for recurrence and locoregional extension'
+- gene: FOXL2
+  alteration: loss (extinction) of expression
+  frequency: null
+  notes: in tumours with aggressive behaviour
+treatments: []
+presentation: []
+key_findings:
+- National multicentre study with the Société Française des Cancers de l'Enfant and 8 paediatric endocrinology centres including 46 patients with juvenile granulosa cell tumours.
+- Activating Gsα mutations (R201H, R201C) were found by laser microdissection, selective amplification and sequencing in 30% of tumours, and the résumé states this mutation is a major prognostic factor for recurrence and locoregional extension.
+- A PNA-clamping method for detecting these mutations was reported as effective and reliable, also applied to 150 DNA samples from McCune-Albright syndrome.
+- Loss of FOXL2 expression occurred in tumours with aggressive behaviour.
+- Dysregulated expression of sex-determination genes (SOX9 and FOXL2) was found, with possible transdifferentiation of Sertoli cells into tumoral granulosa cells in 3 XY patients with testicular granulosa cell tumours.
+relevance_to_jgct: Doctoral thesis behind the Kalfa GNAS, FOXL2 and testicular JGCT papers; résumé only.
+conflicts_with: []
+overlaps_with:
+- pmid-16507630
+- pmid-17430735
+- pmid-18721930
+superseded_by: null
+retracted: false
+notes: 'Doctoral thesis (no thesis value in source_type/study_type/source_tier; recorded as url / genomic / other), supervisor C. Sultan. Written from the French résumé on theses.fr only: theses.fr marks it not accessible online, HAL has no copy, and hdl.handle.net/10068/785722 returned HTTP 500. The thesis cohort overlaps the patients of pmid-16507630 (Gsα), pmid-17430735 (FOXL2 extinction) and pmid-18721930 (testis FOXL2); do not count separately.'
+review_status: draft
+reviewed_by: null
+reviewed_on: null

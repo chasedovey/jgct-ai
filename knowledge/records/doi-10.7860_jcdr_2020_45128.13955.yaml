@@ -2,10 +2,10 @@ source_id: 10.7860/jcdr/2020/45128.13955
 source_type: doi
 source_tier: peer_reviewed
 source_url: https://doi.org/10.7860/jcdr/2020/45128.13955
-retrieved_on: '2026-10-31'
-evidence_basis: abstract
-full_text_source: null
-abstract_source: https://doi.org/10.7860/jcdr/2020/45128.13955
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: https://jcdr.net/articles/PDF/13955/45128_CE[Ra1]_F(KM)_PF1(AG_SHU)_PN(SL).pdf
+abstract_source: null
 language: en
 pmid: null
 doi: 10.7860/jcdr/2020/45128.13955
@@ -20,22 +20,39 @@ n_jgct_patients: 11
 age_range: 5-13 years
 alterations: []
 treatments:
-- regimen: Resection of the ovarian mass
-  setting: 11 girls with JGCT and precocious puberty, India, 2017-2020
-  n: 11
-  outcome: Not stated beyond early stage at presentation
+- regimen: Unilateral salpingo-oophorectomy
+  setting: FIGO 2014 stage IA
+  n: 7
+  outcome: no recurrence (follow-up duration not stated)
+- regimen: Unilateral salpingo-oophorectomy followed by radiotherapy and chemotherapy (regimens not stated)
+  setting: FIGO stage IC
+  n: 3
+  outcome: no recurrence (follow-up duration not stated)
+- regimen: Total abdominal radical hysterectomy with bilateral salpingo-oophorectomy
+  setting: FIGO stage IIC
+  n: 1
+  outcome: no recurrence (follow-up duration not stated)
 presentation:
-- precocious puberty (all 11)
-- elevated estradiol with low LH and FSH
+- breast enlargement
+- intermittent vaginal bleeding
+- abdominal pain
+- abdominal distension from ascites (3)
+- acute abdomen (1)
+- advanced bone age and accelerated height velocity with gait disturbance (1)
 key_findings:
-- 'A prospective three-center Indian series (April 2017 to March 2020) of 11 girls aged 5 to 13 with JGCT presenting with precocious puberty: 7 aged 5 to 8, 3 aged 9 to 12, 1 aged 13; all had elevated estradiol with low LH and FSH, raised T3 with normal TSH and T4, and histology confirmed by immunohistochemistry; most presented at an early stage.'
-- All underwent resection of the ovarian mass; surgery is described as the primary treatment.
-relevance_to_jgct: An 11-patient pediatric series with uniform precocious-puberty presentation and hormone profile.
+- 'Prospective three-institution study in Uttarakhand and Uttar Pradesh, India (April 2017 to March 2020) of 11 girls with ovarian JGCT aged 5-13 years who presented with precocious puberty: 7 aged 5-8, 3 aged 9-12, 1 aged 13.'
+- Symptoms were breast enlargement, intermittent vaginal bleeding and abdominal pain; three had abdominal distension from ascites and one an acute abdomen; tumors were right-sided in 8 and left-sided in 3; median diameter 7.5 cm (range 4-16 cm).
+- Estradiol was 170-221 pmol/L (normal <36), LH <0.3 and FSH <0.4 IU/L; serum inhibin was raised in all 11; beta-hCG, AFP, CA-125, CEA and CA-19.9 were normal; T3 was reported raised (90-112 against a stated range of 3-6 pmol/L) with normal T4 and TSH.
+- 'FIGO 2014 stage: 7 IA, 3 IC, 1 IIC. Stage IA had unilateral salpingo-oophorectomy; stage IC had unilateral salpingo-oophorectomy followed by radiotherapy and chemotherapy; stage IIC had total abdominal radical hysterectomy with bilateral salpingo-oophorectomy. Fertility-sparing surgery in 10 of 11.'
+- All tumors were completely resected, no omental tumor was found, and no recurrence was noted; follow-up duration is not stated. Breast size regressed and estradiol and inhibin fell after treatment.
+- 'IHC: all vimentin, inhibin and CD99 positive and pan-cytokeratin and low-molecular-weight cytokeratin negative; follicles with cystic change in 3 of 11 and granulosa-like cell proliferation in ovarian stroma in 8.'
+- The results state 5-year survival of 80-90% for stages IA and IC and 70% for IIC; it is unclear whether these are the series' own figures (no deaths or recurrences are reported) or literature values.
+relevance_to_jgct: Small prospective Indian series of prepubertal JGCT with uniformly elevated estradiol and inhibin; notable for use of radiotherapy plus chemotherapy in stage IC and internally inconsistent staging and survival statements.
 conflicts_with: []
 overlaps_with: []
 superseded_by: null
 retracted: false
-notes: Written from the abstract only; no open route to the full text was found. Replace with a full-text record when one can be read.
+notes: 'Upgraded 2027-01-01 from an abstract record after the publisher PDF was read in full. Internal inconsistencies: results give 7 IA, 3 IC and 1 IIC, but the discussion says 8 cases (6 IA, 2 IC) were stage I; the stated 5-year survival figures (80-90% IA/IC, 70% IIC) conflict with the statement that no recurrence occurred and are probably not the series'' own outcomes; the T3 reference range appears to be in the wrong unit. The title says ''young females'' but all patients were 5-13 years old. The full text adds the stage distribution, treatments, median size, laterality and the absence of recurrence, which the abstract lacked.'
 review_status: draft
 reviewed_by: null
 reviewed_on: null
