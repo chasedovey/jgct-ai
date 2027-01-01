@@ -1,0 +1,47 @@
+source_id: 10.4102/sajo.v10i0.356
+source_type: doi
+source_tier: registry
+source_url: https://doi.org/10.4102/sajo.v10i0.356
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: https://sajo.org.za/index.php/sajo/article/download/356/1193
+abstract_source: null
+language: en
+pmid: null
+doi: 10.4102/sajo.v10i0.356
+pmcid: null
+title: An interim analysis of the national treatment guideline for paediatric germ cell tumours and sex cord stromal tumours by the South African Association of Paediatric Haematology Oncology
+journal: South African Journal of Oncology
+year: 2026
+first_author: Hendricks M
+study_type: cohort
+tumor_site: ovary
+n_jgct_patients: 6
+age_range: 8-154 months (median 95 months) for the JGCT patients
+alterations: []
+treatments:
+- regimen: Complete resection and observation
+  setting: ovarian JGCT, completely resected (MEGCT-2016 guideline)
+  n: 3
+  outcome: Alive and disease-free at interim analysis
+- regimen: 'Four courses of PEb (P100E500b: cisplatin 100 mg/m2 in five fractionated doses, etoposide 100 mg/m2 daily x5, bleomycin 15 IU/m2 day 3)'
+  setting: ovarian JGCT FIGO stage IC and above (including one stage 3 and one stage 4 with lung metastases)
+  n: 3
+  outcome: Alive and disease-free at interim analysis
+presentation: []
+key_findings:
+- Prospective South African national observational study (MEGCT-2016 guideline, nine paediatric oncology units, enrolment 1 January 2020 to 30 June 2023, 42-month interim analysis) of children under 16 with extracranial germ cell tumours and sex cord stromal tumours.
+- All 6 SCST patients enrolled were girls with primary ovarian JGCT, aged 8-154 months (median 95 months).
+- 'Guideline: SCST are staged by FIGO; completely resected stage 1 tumours are observed; SCST stage 1C and above receive four cycles of P100E500b (cisplatin, etoposide, bleomycin).'
+- Three JGCT patients had complete resection and were observed; three with FIGO stage 1c or above (one stage 3 and one stage 4 with lung metastases) received four courses of PEb.
+- All six JGCT patients were alive and disease-free at the interim assessment; the authors note a previously reported 82.1% 5-year OS for South African SCST and that no relapses had been recorded yet but this is likely to change with time.
+- Overall 62 of 65 patients (95.3%) were treated according to the guideline; follow-up is short.
+relevance_to_jgct: 'First prospective national guideline cohort of paediatric JGCT from Africa: six ovarian JGCT, including stage 3 and stage 4 disease treated with cisplatin-based PEb, all alive and disease-free at short follow-up.'
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: Data collected in a national REDCap database cross-checked against the SAAPHO Tumour Registry, so tier set to registry. Follow-up length for the SCST patients is not stated (enrolment up to June 2023). The paper says "63 record entries" in the abstract but 65 analysed patients in the text, and "62 patients" with mature/immature EGCT where 26 is meant. No overlap with the retrospective 1990-2015 South African SCST series (pmid-33560080); possible overlap with the Johannesburg 2007-2022 hospital series (pmid-41190447) for patients treated 2020-2022, not determinable.
+review_status: draft
+reviewed_by: null
+reviewed_on: null

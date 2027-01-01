@@ -1,0 +1,41 @@
+source_id: 10.59692/1r7zmh41
+source_type: doi
+source_tier: guideline
+source_url: https://doi.org/10.59692/1r7zmh41
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: https://jogeca.com/index.php/jogeca/article/download/866/301
+abstract_source: null
+language: en
+pmid: null
+doi: 10.59692/1r7zmh41
+pmcid: null
+title: Gynaecologic Oncology Society of Kenya (GOSK) clinical management protocol for malignant ovarian sex cord stromal tumors in Kenya - 2026
+journal: Journal of Obstetrics and Gynaecology of Eastern and Central Africa (JOGECA)
+year: 2026
+first_author: Gitau SM
+study_type: guideline
+tumor_site: ovary
+n_jgct_patients: null
+age_range: null
+alterations: []
+treatments: []
+presentation: []
+key_findings:
+- National clinical protocol for malignant ovarian sex cord-stromal tumours (MOSCSTs) from the Gynaecologic Oncology Society of Kenya, adapted (AGREE II appraisal) from NCCN, ESMO 2017, JSGO 2020 and the ESGO guideline for non-epithelial ovarian cancers in adolescents and young adults; recommendations cover all SCST subtypes, with few JGCT-specific statements.
+- 'JGCT-specific statements: juvenile granulosa cell tumours are seen in young girls; Ollier disease and Maffucci syndrome are linked to JGCT; JGCT may present with precocious pseudopuberty (breast development, vaginal bleeding).'
+- In pregnancy, neoadjuvant or adjuvant chemotherapy is recommended only for advanced stage (III-IV) or aggressive subtypes, with poorly differentiated Sertoli-Leydig cell tumours and juvenile granulosa cell tumours named as examples; carboplatin/paclitaxel is preferred over BEP in pregnancy; inhibin B is recommended for suspected granulosa cell tumour because it is typically not affected by normal pregnancy.
+- 'General SCST recommendations: tumour markers inhibin (A and B), CA 125 and AMH for diagnosis plus AFP, hCG and LDH to exclude germ cell tumours; fertility-sparing unilateral salpingo-oophorectomy with staging (omentectomy, washings, peritoneal biopsies) for apparent stage I; routine lymphadenectomy and biopsy of a normal contralateral ovary not recommended; ovarian cystectomy alone not recommended for suspected malignancy.'
+- Endometrial sampling is recommended for adult patients with granulosa cell tumours but not routinely in adolescents and young adults (transvaginal ultrasound of the endometrium where indicated).
+- 'Stage IA/IB: surveillance after complete staging; adjuvant platinum chemotherapy (BEP preferred, 3 cycles; alternatives EP, carboplatin/paclitaxel, platinum monotherapy) considered for stage IC and high-risk histology; advanced disease: cytoreduction and BEP (3-4 cycles under age 40) or carboplatin/paclitaxel.'
+- 'Recurrence: secondary cytoreduction, carboplatin/paclitaxel (BEP not repeated), bevacizumab, hormonal therapy for ER/PR-positive tumours (aromatase inhibitors, tamoxifen) and GnRH agonists (leuprolide, goserelin) for recurrent or chemoresistant granulosa cell tumours.'
+- Low-risk disease is defined as stage IA/IB, complete resection, favourable histology (most adult GCT and SLCT) and tumour under 5-7 cm; high-risk includes stage II-IV, incomplete staging, poorly differentiated histology, recurrence and tumour >10 cm; lifelong surveillance is recommended, and completion surgery after childbearing, especially for adult-type GCT.
+relevance_to_jgct: African national SCST guideline; names JGCT as an aggressive subtype for which chemotherapy in pregnancy may be indicated, but otherwise gives no JGCT-specific staging, risk or chemotherapy rules and does not address paediatric JGCT separately.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: Introduction and epidemiology sections (1.1-1.4) did not extract from the PDF (only headings); all recommendation tables, evidence-synthesis tables, regimens and surveillance sections were read. The protocol is written for adult gynaecologic oncology practice; JGCT is not classified in its low-risk or high-risk histology examples.
+review_status: draft
+reviewed_by: null
+reviewed_on: null
