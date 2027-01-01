@@ -1,0 +1,37 @@
+source_id: '42791067'
+source_type: pmid
+source_tier: peer_reviewed
+source_url: https://pubmed.ncbi.nlm.nih.gov/42791067/
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: PMC13725636
+abstract_source: null
+language: en
+pmid: '42791067'
+doi: 10.1136/jcp-2026-210719
+pmcid: PMC13725636
+title: 'Ancillary testing in paediatric non-CNS solid tumours: a real-world comparison with WHO criteria.'
+journal: Journal of clinical pathology
+year: 2026
+first_author: Bruinsma R
+study_type: cohort
+tumor_site: ovary
+n_jgct_patients: 3
+age_range: null
+alterations: []
+treatments: []
+presentation: []
+key_findings:
+- Retrospective review of all 309 primary non-CNS solid paediatric tumours diagnosed 2019-2021 at the Dutch national paediatric oncology centre (Princess Maxima Center), categorising which diagnostic modalities were necessary for the final diagnosis.
+- Of 10 non-germ cell ovarian tumours, 3 (30%) were juvenile granulosa cell tumours (with 4 SLCT, 2 SCCOHT, 1 serous borderline tumour).
+- All 3 JGCT were diagnosed with morphology plus immunohistochemistry; none by morphology alone and none required molecular testing (Table 7).
+- The WHO paediatric classification lists morphology as essential and IHC as desirable for JGCT; the authors classify their JGCT finding as not concordant with WHO (0/3) because IHC was needed in every case, and conclude that while typical cases may be diagnosed by morphology alone, broad morphological variability often necessitates IHC.
+relevance_to_jgct: Small real-world data point that pediatric JGCT diagnosis in a national expert centre required IHC in all 3 cases but no molecular testing.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: Read in full (PMC13725636). The specific IHC markers used for JGCT are not reported, nor patient ages or outcomes. Same centre could have contributed JGCT patients to other Dutch series; no Dutch JGCT record with overlapping years was found in the knowledge base.
+review_status: draft
+reviewed_by: null
+reviewed_on: null
