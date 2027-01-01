@@ -2,10 +2,10 @@ source_id: '21623383'
 source_type: pmid
 source_tier: peer_reviewed
 source_url: https://pubmed.ncbi.nlm.nih.gov/21623383/
-retrieved_on: '2026-10-29'
-evidence_basis: abstract
-full_text_source: null
-abstract_source: https://pubmed.ncbi.nlm.nih.gov/21623383/
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: https://www.nature.com/articles/modpathol201195.pdf?error=cookies_not_supported&code=150941f8-946f-4e62-917a-04670051d8ae
+abstract_source: null
 language: en
 pmid: '21623383'
 doi: 10.1038/modpathol.2011.95
@@ -14,33 +14,51 @@ title: Prognostic significance of FOXL2 mutation and mRNA expression in adult an
 journal: Modern pathology
 year: 2011
 first_author: D'Angelo E
-study_type: genomic
+study_type: cohort
 tumor_site: ovary
 n_jgct_patients: 20
-age_range: null
+age_range: median 36 years (IQR 18-39)
 alterations:
 - gene: FOXL2
   alteration: C402G (p.C134W) mutation
-  frequency: 0/18
-  notes: null
+  frequency: 0/18 JGCT (19/27 adult GCT)
+  notes: Direct sequencing of FFPE DNA.
 - gene: FOXL2
-  alteration: high mRNA/protein expression
-  frequency: not stated in abstract
-  notes: Associated with worse OS and DFS in JGCT.
-treatments: []
+  alteration: higher mRNA expression (cutoff 2 RU)
+  frequency: not stated
+  notes: In JGCT associated with worse DFS (P=0.039, data not shown) and OS (P=0.039). JGCT median mRNA 2.34 (IQR 0.7-12.4) vs higher in all adult GCT.
+- gene: FOXL2
+  alteration: protein expression by IHC
+  frequency: 14/19 JGCT positive
+  notes: Stronger (2+/3+) staining associated with worse OS and DFS than negative/weak (P=0.02) in JGCT, not in adult GCT.
+treatments:
+- regimen: unilateral salpingo-oophorectomy
+  setting: initial
+  n: 14
+  outcome: not reported separately
+- regimen: bilateral salpingo-oophorectomy
+  setting: initial
+  n: 6
+  outcome: not reported separately
 presentation: []
 key_findings:
-- 34 adult and 20 juvenile GCTs examined for FOXL2 C402G mutation, with expression by quantitative PCR and immunohistochemistry.
-- FOXL2 (C402G) mutation present in 19/27 (70%) adult-type tumors but none of the juvenile tumors (0/18).
-- FOXL2 mRNA expression levels had an impact on disease-free survival in both adult and juvenile GCTs.
-- Patients with JGCT and higher FOXL2 protein expression had worse overall and disease-free survival than those with negative or weakly immunoreactive tumors.
-relevance_to_jgct: Confirms absence of FOXL2 C402G mutation in JGCT and reports FOXL2 expression level as prognostic in JGCT.
+- 'Retrospective series of 54 ovarian GCTs (1984-2009; 8 from Hospital de Sant Pau Barcelona, 46 from consultation files of one author): 34 adult and 20 juvenile GCTs.'
+- JGCT patients had median age 36 years (IQR 18-39) versus 51 (36-69) for adult GCT; JGCT median size 18 cm (IQR 12-25) and median mitoses 12/10 HPF (IQR 6-21) versus 11 cm and 5/10 HPF for adult GCT.
+- 'JGCT stages: 15/20 IA (75%), 2/20 IC (10%), 1/20 IIIB (5%), 2/20 IIIC (10%); 14 (70%) had unilateral and 6 (30%) bilateral salpingo-oophorectomy. Three JGCTs had a separate Sertoli or Sertoli-Leydig component.'
+- 'JGCT histology: confluent solid nodules with sheets or irregular follicle-like spaces containing amphophilic fluid; nuclei without grooves, larger and more hyperchromatic than in adult GCT.'
+- 'Follow-up (2 to 26 years, median 9) available for 13/20 JGCT: 3 (23%) developed metastases and died of tumor 2 to 6 months later (one stage IA, one IIIB, one IIIC); 10 (77%) alive without disease. No adult GCT patient died of tumor.'
+- JGCT patients had worse overall survival than adult GCT patients (P=0.034) with no difference in disease-free survival; in JGCT, recurrence was a powerful predictor of outcome (P=0.000), also in stage IA (P=0.025). No clinicopathologic feature studied correlated with recurrence.
+- FOXL2 C402G was found in 19/27 (70%) adult GCT and 0/18 JGCT.
+- All adult GCTs overexpressed FOXL2 mRNA compared with normal ovary and with JGCT (JGCT median 2.34 RU, IQR 0.7-12.4; P=0.032).
+- In JGCT, higher FOXL2 mRNA (cutoff 2 RU) was associated with worse DFS (P=0.039) and OS (P=0.039); FOXL2 immunostaining was positive in 14/19 JGCT and stronger (2+/3+) staining was associated with worse OS and DFS (P=0.02); protein expression had no prognostic value in adult GCT.
+- The authors note their mRNA findings differ from Jamieson et al, who found similar FOXL2 levels in all tumors and controls.
+relevance_to_jgct: Consultation-based series of 20 JGCT, mostly adults, showing absence of FOXL2 C134W and reporting that higher FOXL2 expression is linked to worse survival in JGCT, with 3 of 13 followed JGCT patients dying of disease.
 conflicts_with:
 - pmid-17430735
 overlaps_with: []
 superseded_by: null
 retracted: false
-notes: Direction of FOXL2-expression prognostic effect conflicts with pmid-17430735, which associated absent/reduced FOXL2 expression with aggressive JGCT. Written from the abstract only (restored 2026-10-31 under the abstract rule); full text not obtainable by any open route.
+notes: Full text replaces earlier abstract-only record. Direction of the FOXL2-expression prognostic effect conflicts with pmid-17430735, which associated absent/reduced FOXL2 expression with aggressive JGCT. JGCT cohort is unusually old (median 36 y) and drawn largely from consultation files, so likely enriched for difficult cases; survival analyses rest on 13 followed JGCT patients.
 review_status: draft
 reviewed_by: null
 reviewed_on: null

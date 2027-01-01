@@ -2,10 +2,10 @@ source_id: '15502809'
 source_type: pmid
 source_tier: peer_reviewed
 source_url: https://pubmed.ncbi.nlm.nih.gov/15502809/
-retrieved_on: '2026-10-31'
-evidence_basis: abstract
-full_text_source: null
-abstract_source: https://pubmed.ncbi.nlm.nih.gov/15502809/
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: https://www.nature.com/articles/3800311.pdf?error=cookies_not_supported&code=1d2c7bf2-6067-4cb2-8138-ec4f7c06015e
+abstract_source: null
 language: en
 pmid: '15502809'
 doi: 10.1038/modpathol.3800311
@@ -22,13 +22,23 @@ alterations: []
 treatments: []
 presentation: []
 key_findings:
-- 'Review comparing sex cord-stromal tumors of ovary and testis: granulosa cell tumors in both gonads divide into adult and juvenile forms; the juvenile granulosa cell tumor of the testis tends to occur in the first 6 months of life and must be distinguished from yolk sac tumor, which occurs slightly later; sex cord tumors are EMA-negative and inhibin- and calretinin-positive, the converse of endometrioid carcinoma.'
-relevance_to_jgct: Expert comparison of ovarian and testicular JGCT and the yolk sac differential.
+- Narrative pathology review (USCAP course handout) comparing ovarian and testicular sex cord-stromal tumors; no case series of its own for JGCT.
+- Granulosa cell tumors in both gonads are divided into adult and juvenile forms; the author stresses these are terms of convenience for the usual age group, with exceptions in each.
+- In the ovary the adult form is much more common than the juvenile form, whereas in the testis, on the basis of material the author sees, the juvenile form is more common; testicular granulosa cell tumors of both types are more common than testicular Sertoli-Leydig cell tumors.
+- Ovarian JGCT is more uniformly distributed through the first two decades, while testicular JGCT tends to occur in the first 6 months of life; the tumors are morphologically similar in both gonads.
+- Ovarian JGCT is distinguished from most adult GCTs by a solid and follicular pattern with follicles of irregular size and shape, luteinization of tumor cells, and nuclear immaturity with an often brisk mitotic rate; occasional adult GCTs have abundant luteinized cytoplasm but lack the juvenile architecture.
+- Marked nuclear pleomorphism occurs in almost 15% of ovarian JGCTs; for stage I tumors it is not proven to have adverse prognostic significance, and there is often more pleomorphism than in inherently more malignant tumors such as yolk sac tumor.
+- Testicular JGCT is stated to be the most common testicular neoplasm in the first 6 months of life; yolk sac tumor of the testis peaks after 6 months; testicular JGCT is uncommon in older children and exceptionally rare in adults; occasional cases arose in undescended testes of infants with intersex disorders; all reported examples have been benign.
+- Testicular JGCTs range up to 6 cm, solid (often nodular yellow-orange or tan-white), cystic or both, with thin-walled cysts holding viscid or gelatinous fluid or clotted blood; microscopy shows follicles of varying size with basophilic or eosinophilic mucicarminophilic fluid, sheets and nodules, sometimes extensive hyalinization or basophilic mucinous intercellular fluid giving a vaguely chondroid look; mitoses usually evident and sometimes prominent.
+- 'Key testicular differential is yolk sac tumor, especially when JGCT has a reticular-like loose pattern and brisk mitoses: follicles favor JGCT (provided polyvesicular vitelline cysts are not misread), AFP immunostaining is negative and inhibin likely positive in JGCT; serum AFP is unhelpful in very young infants because it is physiologically high.'
+- 'Immunohistochemistry: sex cord tumors are EMA-negative and inhibin- and calretinin-positive, the converse of endometrioid carcinoma; typical granulosa cell tumors may be inhibin negative; sex cord tumors may also be melan-A and CD99 positive.'
+- Sex cord tumors are almost always stage I and unilateral, so bilaterality or higher stage should make the diagnosis of a sex cord tumor suspect; metastatic melanoma can mimic granulosa cell tumor.
+relevance_to_jgct: Expert pathology review setting out how JGCT differs from adult GCT and from yolk sac tumor in ovary and testis, including the age pattern of testicular JGCT and the meaning of nuclear pleomorphism.
 conflicts_with: []
 overlaps_with: []
 superseded_by: null
 retracted: false
-notes: Written from the abstract only; no open route to the full text was found. Replace with a full-text record when one can be read.
+notes: Full text replaces earlier abstract-only record. Statements are the author's expert synthesis with citations, not new data. The doi item 10.1016/s0893-3952(22)04460-x is the same paper and was skipped as a duplicate.
 review_status: draft
 reviewed_by: null
 reviewed_on: null
