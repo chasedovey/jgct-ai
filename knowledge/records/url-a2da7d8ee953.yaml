@@ -1,0 +1,43 @@
+source_id: a2da7d8ee953
+source_type: url
+source_tier: other
+source_url: https://theses.fr/2015USPCC308
+retrieved_on: '2027-01-01'
+evidence_basis: abstract
+full_text_source: null
+abstract_source: https://theses.fr/api/v1/theses/these/2015USPCC308
+language: fr
+pmid: null
+doi: null
+pmcid: null
+title: Exploration génomique et fonctionnelle des tumeurs des cellules de la granulosa ovarienne (doctoral thesis)
+journal: Doctoral thesis, Université Sorbonne Paris Cité
+year: 2015
+first_author: Bessière L
+study_type: genomic
+tumor_site: ovary
+n_jgct_patients: null
+age_range: null
+alterations:
+- gene: AKT1
+  alteration: in-frame duplications
+  frequency: more than 60% of samples (French résumé; English résumé says 60%)
+  notes: null
+treatments: []
+presentation: []
+key_findings:
+- The thesis searched for a common genetic marker of JGCT using global characterisation and a candidate-gene approach focused on the PI3K/AKT/mTOR pathway.
+- In-frame duplications in AKT1 were found in more than 60% of samples (French résumé; the English résumé says 60%).
+- The mutant AKT1 proteins were enriched at the membrane, hyperphosphorylated and hyperactive, and gave cells a shaggy (hirsute) membrane phenotype.
+- Point mutations in AKT1 differing from tumour to tumour were also found; their activity remained to be characterised.
+- A second part concerned the mechanism of the adult-type FOXL2 C134W mutation using an isogenic cell tool (not JGCT-specific).
+relevance_to_jgct: Doctoral thesis behind the 2015 AKT1 duplication discovery in JGCT; résumé only.
+conflicts_with: []
+overlaps_with:
+- pmid-26137586
+superseded_by: null
+retracted: false
+notes: Doctoral thesis (no thesis value in source_type/study_type/source_tier; recorded as url / genomic / other), supervisor R. A. Veitia. Written from the theses.fr résumés (French and English) only; theses.fr marks it not accessible online and HAL/TEL holds no copy. Number of JGCT samples not stated in the résumé. Findings overlap pmid-26137586 (Bessière et al. 2015); do not count separately.
+review_status: draft
+reviewed_by: null
+reviewed_on: null

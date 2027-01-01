@@ -30,7 +30,8 @@ key_findings:
 - Tumor cells showed aberrant nuclear FOXL2 expression resembling ovarian granulosa cells; SOX9 was sequestered in cytoplasm or markedly under-expressed; FOXL2 and SOX9 mutually exclusive where SOX9 residual.
 relevance_to_jgct: Shows testicular JGCT cells express the ovarian determinant FOXL2, supporting transdifferentiation.
 conflicts_with: []
-overlaps_with: []
+overlaps_with:
+- url-05f8a0df625a
 superseded_by: null
 retracted: false
 notes: Written from the abstract only (restored 2026-10-31 under the abstract rule); full text not obtainable by any open route.

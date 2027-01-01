@@ -1,0 +1,69 @@
+source_id: 37f77a126c08
+source_type: url
+source_tier: other
+source_url: http://www.nusl.cz/ntk/nusl-692298
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: https://dspace.cuni.cz/bitstream/handle/20.500.11956/205780/140132932.pdf?sequence=1&isAllowed=y
+abstract_source: null
+language: cs
+pmid: null
+doi: null
+pmcid: null
+title: Komplexní morfologická, imunohistochemická a molekulárně biologická analýza sex cord-stromálních nádorů ovaria (Complex morphological, immunohistochemical and molecular biological analysis of ovarian sex cord-stromal tumors; PhD thesis)
+journal: Doctoral thesis, Charles University, First Faculty of Medicine, Prague
+year: 2025
+first_author: Šafanda A
+study_type: genomic
+tumor_site: ovary
+n_jgct_patients: 5
+age_range: mean 19 years, median 16, range stated as 17-83 (as printed)
+alterations:
+- gene: AKT1
+  alteration: internal tandem duplication
+  frequency: 2/5 (40%)
+  notes: one also carried a likely pathogenic (class 4) CHEK2 mutation
+- gene: TERT
+  alteration: promoter c.-124C>T
+  frequency: 1/5
+  notes: present in primary and its recurrence
+- gene: EP400
+  alteration: mutation
+  frequency: 1/5
+  notes: null
+- gene: FOXL2
+  alteration: c.402C>G (p.C134W) absent
+  frequency: 0/5
+  notes: null
+- gene: PTEN
+  alteration: loss of protein expression by IHC without mutation, deletion or promoter hypermethylation
+  frequency: 3/5 (60%)
+  notes: all three in AKT1-wild-type tumours
+- gene: DICER1
+  alteration: no somatic mutation
+  frequency: 0/5
+  notes: null
+treatments:
+- regimen: unilateral (n=4) or bilateral (n=1) adnexectomy, hysterectomy in one
+  setting: FIGO I (n=4), FIGO III (n=1)
+  n: 5
+  outcome: follow-up available for 4, 20-79 months (mean 41); case 3 recurred
+presentation: []
+key_findings:
+- Of 10 cases originally diagnosed as JGCT (2009-2022), central review reclassified 4 (2 Sertoli-Leydig cell tumours, 2 sex cord-stromal tumours NOS) and found 1 duplicate (a recurrence), leaving 5 primary JGCTs plus 1 related recurrence; one tumour diagnosed as Sertoli-Leydig cell tumour was reclassified as JGCT in the SLCT series.
+- Four tumours were FIGO stage I and one FIGO III; all were multicystic, 8-18 cm (mean 12.6, median 12 cm), mostly microfollicular with a variable solid component.
+- All 5 were positive for SF1, inhibin A, calretinin, FOXL2, ER, PR, AR, CKAE1/3, CD99 and stathmin; WT1 was positive in 1/5; p53 wild-type pattern and p16 negative in all; HER2 and PD-L1 (TPS <1%) negative; MMR proteins retained; CAIX not expressed.
+- Ki-67 median 30% (range 4-47%, mean 26.8%); the two AKT1-mutated tumours had lower Ki-67 than the AKT1-wild-type tumours.
+- 'Targeted DNA NGS found pathogenic or likely pathogenic mutations in 80%: AKT1 internal tandem duplication in 2/5 (one with CHEK2), TERT promoter c.-124C>T in 1 (same in its recurrence), EP400 in 1; none had FOXL2 C134W; tumour mutational burden was low (mean 5 mutations/Mb).'
+- PTEN protein loss by immunohistochemistry in 3/5 (60%), all AKT1-wild-type, without PTEN mutation, deletion or promoter hypermethylation; the author concludes JGCT pathogenesis is likely driven by PI3K/AKT/mTOR activation and may be targetable.
+relevance_to_jgct: Czech doctoral thesis compiling the Prague group's sex cord-stromal tumour studies; its JGCT cohort (5 cases) is the one published in pmid-39773640 and used in pmid-39215355, adding thesis-level detail on central review reclassification and PTEN methylation testing.
+conflicts_with: []
+overlaps_with:
+- pmid-39773640
+- pmid-39215355
+superseded_by: null
+retracted: false
+notes: 'Doctoral thesis (no thesis value in source_type/study_type/source_tier; recorded as url / genomic / other). Supervisor K. Němejcová. 189-page PDF read this run: methods 3.1.2 (JGCT cohort), results 4.2 (JGCT morphology, IHC, molecular), discussion passages on JGCT (IHC, Ki-67, p16, HER2, MMR, PTEN, AKT1/TERT/EP400/DICER1), conclusion, Czech abstract and English summary; AGCT/SLCT chapters not used. Table 10 (clinical data per case) and Figure 10 (per-case profile) are images and were not extractable. The printed age statistics are internally inconsistent (median 16 outside stated range 17-83); copied as printed. Same JGCT patients as pmid-39773640 (Figure 10 is stated to be taken from Safanda et al. 2025) and likely pmid-39215355; do not count separately.'
+review_status: draft
+reviewed_by: null
+reviewed_on: null

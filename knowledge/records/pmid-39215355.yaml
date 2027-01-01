@@ -34,6 +34,7 @@ relevance_to_jgct: 'Immunohistochemistry of 5 JGCTs within a large sex cord-stro
 conflicts_with: []
 overlaps_with:
 - pmid-41870959
+- url-37f77a126c08
 superseded_by: null
 retracted: false
 notes: Series is from the same Prague pathology group as other FRalpha/sex cord-stromal TMA studies; JGCT cases likely overlap with those series. Only 5 JGCTs; the JGCT median age of 26 years suggests many are not pediatric cases. Journal, first author and DOI not stated in the fetched text.
