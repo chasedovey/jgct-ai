@@ -2,10 +2,10 @@ source_id: '40269311'
 source_type: pmid
 source_tier: peer_reviewed
 source_url: https://pubmed.ncbi.nlm.nih.gov/40269311/
-retrieved_on: '2026-10-31'
-evidence_basis: abstract
-full_text_source: null
-abstract_source: https://pubmed.ncbi.nlm.nih.gov/40269311/
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: PMC12152133
+abstract_source: null
 language: en
 pmid: '40269311'
 doi: 10.1038/s41416-025-03012-6
@@ -16,19 +16,48 @@ year: 2025
 first_author: Laga T
 study_type: genomic
 tumor_site: ovary
-n_jgct_patients: 1
-age_range: null
+n_jgct_patients: 9
+age_range: single-cell jGSCT patient aged 5 years
 alterations: []
-treatments: []
+treatments:
+- regimen: fertility-sparing surgery, R0, no adjuvant therapy (follow-up)
+  setting: FIGO IA, treatment-naive, single-cell sample P11
+  n: 1
+  outcome: complete remission, no recurrence; overall survival 42 months
 presentation: []
 key_findings:
-- 'Single-cell RNA sequencing of 66,919 cells from 12 ovarian germ cell and sex cord-stromal tumors (7 adult granulosa, 1 juvenile granulosa, 1 Sertoli-Leydig, 2 immature teratoma, 1 dysgerminoma): dysgerminoma showed an immune-activated microenvironment; adult granulosa cell tumors a fibroblast-rich immune-desert phenotype with immunosuppressive macrophages; the juvenile tumor''s profile is not described in the abstract.'
-relevance_to_jgct: One JGCT in the first single-cell atlas of ovarian stromal tumors.
+- 'Single-cell RNA sequencing of 66,919 cells from 12 fresh tumours at University Hospitals Leuven (2020-2023): 7 adult granulosa cell tumours (4 treatment-naive, 3 recurrent), 1 juvenile granulosa cell tumour (P11), 1 Sertoli-Leydig, 2 immature teratomas and 1 dysgerminoma.'
+- The JGCT patient (P11) was 5 years old with a primary FIGO IA ovarian tumour, treated by fertility-sparing surgery with R0 resection and no adjuvant therapy; complete remission, no recurrence, overall survival 42 months; PD-L1 combined positive score 0.
+- The JGCT sample contained a higher fraction of myeloid cells than the adult GCT samples (17% versus 6%).
+- Both adult and juvenile granulosa tumours had extremely low abundances of T cell subclusters (immune desert); NK cells were the predominant lymphoid phenotype across sex cord-stromal tumours. Anti-inflammatory CX3CR1 and LYVE1 macrophages dominated the myeloid compartment in granulosa tumours, with a similar distribution in the JGCT and Sertoli-Leydig samples.
+- PD-L1 immunohistochemistry in a validation cohort of 112 non-epithelial ovarian tumours included 9 JGCT; all sex cord-stromal tumours had near-zero PD-L1 expression (CPS < 10); only pure dysgerminomas expressed PD-L1.
+- Bulk RNA-seq validation (27 adult GCT, 5 dysgerminomas) and the fibroblast-dominated, immune-cold microenvironment findings concern adult GCT; no JGCT was in the bulk cohort.
+- Authors note limited sample size, with few patients per subgroup.
+relevance_to_jgct: One JGCT profiled at single-cell level (immune-cold, more myeloid cells than adult GCT) and nine JGCT with near-zero PD-L1, arguing against immune-checkpoint targets in JGCT.
 conflicts_with: []
 overlaps_with: []
 superseded_by: null
 retracted: false
-notes: Written from the abstract only; no open route to the full text was found. Replace with a full-text record when one can be read.
+notes: 'Upgraded from an abstract record: the abstract did not describe the JGCT. n_jgct_patients counts the 9 JGCT in the PD-L1 validation cohort (Table S2, biobank 2003-2023); whether the single-cell JGCT P11 is among them is not stated.'
 review_status: draft
 reviewed_by: null
 reviewed_on: null
+patients:
+- id: P11
+  sex: F
+  age_years: 5
+  site: ovary
+  stage: IA
+  stage_system: FIGO 2014
+  rupture: null
+  malignant_ascites: null
+  mitoses_per_10hpf: null
+  tumor_size_cm: null
+  presentation: []
+  surgery: other
+  chemotherapy: none
+  chemo_setting: none
+  relapse: false
+  outcome: NED
+  follow_up_months: 42
+  notes: fertility-sparing surgery, R0; CPS 0; overall survival 42 months stated
