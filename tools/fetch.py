@@ -175,6 +175,8 @@ def cites(pmid, direction="citing"):
 
 
 if __name__ == "__main__":
+    if len(sys.argv) < 2 or any(a in ("-h", "--help") for a in sys.argv[1:]):
+        print(__doc__); sys.exit(0)  # never treat a help flag as a search query
     cmd, args = sys.argv[1], sys.argv[2:]
     mx = 1000
     if "--max" in args:
