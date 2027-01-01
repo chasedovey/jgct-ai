@@ -1,0 +1,62 @@
+source_id: 10.4067/s0717-75262015000300009
+source_type: doi
+source_tier: peer_reviewed
+source_url: https://doi.org/10.4067/s0717-75262015000300009
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: https://scielo.conicyt.cl/pdf/rchog/v80n3/art09.pdf
+abstract_source: null
+language: es
+pmid: null
+doi: 10.4067/s0717-75262015000300009
+pmcid: null
+title: Diagnóstico prenatal de tumor de células de la granulosa de tipo juvenil
+journal: Revista Chilena de Obstetricia y Ginecología
+year: 2015
+first_author: González B I
+study_type: case_report
+tumor_site: testis
+n_jgct_patients: 1
+age_range: prenatal (35 weeks gestation); surgery at 24 hours of life
+alterations: []
+treatments:
+- regimen: Right inguinal radical orchiectomy with spermatic cord at 24 hours of life; no adjuvant therapy
+  setting: neonatal testicular JGCT
+  n: 1
+  outcome: healthy at 2 months after surgery with progressive fall in AFP
+presentation:
+- prenatal ultrasound finding of enlarged right testis (24 mm) with multiple anechoic cysts at 35 weeks
+- enlarged heterogeneous right testis 30 x 20 mm at birth
+key_findings:
+- Third-trimester ultrasound at 35 weeks showed a normal 13 mm left testis and a 24 mm right testis with multiple anechoic, dysplastic-appearing formations; the rest of the fetal anatomy was normal.
+- At birth (39+2 weeks, 2910 g) the right testis measured 30 x 20 mm; scrotal ultrasound showed a 24 x 17 mm solid mass with multiple cystic areas and increased Doppler vascularity.
+- AFP was 45,836.5 ng/mL and beta-hCG 59.61 mIU/mL; other tests including chest X-ray and abdominal ultrasound were normal.
+- Right inguinal orchiectomy at 24 hours of life; specimen 7 g, testis 2.5 cm, multicystic with solid tracts and no recognizable normal testis.
+- 'IHC: tumor cells expressed vimentin, alpha-inhibin, CD99, S100 and cytokeratin AE1/AE3; AFP, PLAP, D2-40, glypican-3, CD117 and CD30 negative; Ki67 20%; some mitoses.'
+- No complications; discharged at 36 hours of life; healthy 2 months after surgery with progressive decline of AFP on follow-up.
+- Authors state only three other prenatally diagnosed cases had been published and that orchiectomy is curative, with no metastasis described (secondhand).
+relevance_to_jgct: Prenatally detected testicular JGCT (fourth such case per the authors) with very high neonatal AFP, treated by orchiectomy on day 1.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: Spanish-language case from Hospital Universitario Miguel Servet, Zaragoza, Spain, published in a Chilean journal; read in full in Spanish from the SciELO Chile PDF. The high AFP is not interpreted by the authors beyond noting its decline; AFP is physiologically high in neonates. Orchiectomy was radical despite benign-behaving entity.
+review_status: draft
+reviewed_by: null
+reviewed_on: null
+patients:
+- id: '1'
+  sex: M
+  age_years: 0.0
+  site: testis
+  tumor_size_cm: 2.5
+  presentation:
+  - scrotal_mass
+  - incidental
+  surgery: orchiectomy
+  chemotherapy: none
+  chemo_setting: none
+  relapse: false
+  outcome: NED
+  follow_up_months: 2
+  notes: prenatal detection at 35 weeks; AFP 45,836.5 ng/mL; Ki67 20%
