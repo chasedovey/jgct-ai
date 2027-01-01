@@ -37,7 +37,7 @@ REPO_URL = "https://github.com/mrcloudchase/jgct-ai"
 TIER_LABEL = {
     "peer_reviewed": "Peer-reviewed article", "guideline": "Guideline", "registry": "Registry report",
     "database": "Database entry", "preprint": "Preprint", "conference_abstract": "Conference abstract",
-    "organization": "Organization page", "other": "Other",
+    "organization": "Organization page", "thesis": "Thesis", "other": "Other",
 }
 TYPE_LABEL = {
     "case_report": "Case report", "case_series": "Case series", "cohort": "Cohort study", "genomic": "Genomic study",
