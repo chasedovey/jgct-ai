@@ -2,10 +2,10 @@ source_id: '26964727'
 source_type: pmid
 source_tier: peer_reviewed
 source_url: https://pubmed.ncbi.nlm.nih.gov/26964727/
-retrieved_on: '2026-10-31'
-evidence_basis: abstract
-full_text_source: null
-abstract_source: https://pubmed.ncbi.nlm.nih.gov/26964727/
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: https://abis-files.ankara.edu.tr/avesis/337d4f1d-8b2c-49ff-97e0-e64d4b59effe?AWSAccessKeyId=IWSFAYG2FPIW95WAB9B5&Expires=1798818761&Signature=Bqg2nVLk7%2BlVWskdgqdtGBU3mKQ%3D
+abstract_source: null
 language: en
 pmid: '26964727'
 doi: 10.1210/jc.2015-3500
@@ -16,20 +16,26 @@ year: 2016
 first_author: Atay Z
 study_type: cohort
 tumor_site: ovary
-n_jgct_patients: null
-age_range: null
+n_jgct_patients: 1
+age_range: 0.3-11.3 years (whole cohort); ovarian tumor group 4-11.3 years
 alterations: []
 treatments: []
 presentation:
-- gonadotropin-independent precocious puberty
+- breast and pubic hair development (JGCT patient)
+- slightly elevated estradiol with very high testosterone (JGCT patient)
 key_findings:
-- 'Nationwide Turkish study of 129 children (102 girls) with non-CAH gonadotropin-independent precocious puberty (estimated prevalence 14 per million): functional ovarian cyst 37%, McCune-Albright syndrome 26%; ovarian tumors included mature cystic teratoma, dysgerminoma, juvenile granulosa tumor and steroid cell tumor.'
-relevance_to_jgct: Places JGCT among the rarer causes of peripheral precocious puberty in girls.
+- Turkish nationwide web-based multicenter study (29 centers) of 129 children (102 girls, 27 boys) with gonadotropin-independent precocious puberty excluding congenital adrenal hyperplasia; estimated prevalence 14 per 1,000,000 children.
+- Functional ovarian cyst was the commonest etiology (37% of all; 47 girls) followed by McCune-Albright syndrome (26%; 34 girls); 12 girls with McCune-Albright had a solitary ovarian cyst (mean 27.9 mm vs 37.0 mm in functional cysts).
+- 'Five girls (4.9% of girls) had histologically proven ovarian tumors: mature cystic teratoma (2), dysgerminoma (1), steroid cell tumor (1) and juvenile granulosa cell tumor (1); ovarian-tumor group mean age 7.3 years (range 4-11.3), mean symptom duration 15.8 months, mean estradiol 28.4 pg/mL (20-48).'
+- The one JGCT patient had breast and pubic hair development, a slightly elevated estradiol and a very high testosterone level; no further details (age, stage, treatment, outcome) are given for her.
+- 'Nine of 102 girls had heterosexual precocity: adrenocortical tumors (7) and ovarian tumors (2).'
+- The authors recommend screening for McCune-Albright features (skin, bone, other endocrine hyperfunction) before diagnosing a functional ovarian cyst.
+relevance_to_jgct: 'Places JGCT in the differential of peripheral precocious puberty: 1 of 129 non-CAH GIPP cases (1 of 5 ovarian tumors) in a Turkish national cohort, presenting with mixed estrogenic and androgenic signs.'
 conflicts_with: []
 overlaps_with: []
 superseded_by: null
 retracted: false
-notes: Written from the abstract only; no open route to the full text was found. Replace with a full-text record when one can be read.
+notes: Upgraded 2027-01-01 from an abstract record after reading the full text (institutional repository PDF of the JCEM article). The full text resolves the JGCT count (one patient) and her mixed presentation with very high testosterone, which the abstract lacked. Individual data for the JGCT patient are limited to the single discussion sentence, so no patients block is given.
 review_status: draft
 reviewed_by: null
 reviewed_on: null
