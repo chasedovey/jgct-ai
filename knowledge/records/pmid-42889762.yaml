@@ -1,0 +1,46 @@
+source_id: '42889762'
+source_type: pmid
+source_tier: peer_reviewed
+source_url: https://pubmed.ncbi.nlm.nih.gov/42889762/
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC13671097/pdf/CCR3-14-e73700.pdf
+abstract_source: null
+language: en
+pmid: '42889762'
+doi: 10.1002/ccr3.73700
+pmcid: PMC13671097
+title: 'Multidisciplinary Management of a Giant Ovarian Sertoli-Leydig Cell Tumor Presenting With Isosexual Precocious Puberty: A Pediatric Case Report.'
+journal: Clinical case reports
+year: 2026
+first_author: Bouramdane S
+study_type: case_report
+tumor_site: ovary
+n_jgct_patients: 0
+age_range: 7 years 4 months
+alterations: []
+treatments:
+- regimen: 3 cycles VIP (etoposide, ifosfamide, cisplatin) neoadjuvant, left salpingo-oophorectomy with omental segment resection, then a 4th VIP cycle
+  setting: Sertoli-Leydig cell tumor (not JGCT), FIGO IC2 from preoperative biopsy capsular breach
+  n: 1
+  outcome: complete remission at 27 months; transient rise of inhibin B and estradiol at 15 months without radiological recurrence, normalized spontaneously
+presentation:
+- isosexual peripheral precocious puberty (Tanner B2, P3)
+- intermittent vaginal bleeding
+- progressive abdominal distension
+- giant abdominopelvic mass
+key_findings:
+- A 7-year-4-month-old girl had 2 months of abdominal distension and intermittent vaginal bleeding, Tanner II breasts and Tanner III pubic hair, no virilization, and a solid-cystic abdominopelvic mass of 135 x 90 x 195 mm on MRI; bone age matched chronological age.
+- 'Hormones showed a JGCT-like profile: estradiol 378 pg/mL, inhibin B >5000 pg/mL, AMH 30.2 ng/mL with suppressed LH and FSH, and only moderately raised testosterone (0.479 ng/mL) and androstenedione; AFP and beta-hCG normal.'
+- On the resection specimen after VIP chemotherapy the initial histological impression was a sex cord-stromal tumor suggestive of juvenile granulosa cell tumor; androgen receptor expression (with inhibin and calretinin) supported a residual Sertoli-Leydig cell tumor, the final diagnosis.
+- The authors state that estrogen-secreting pediatric SLCT clinically overlaps with JGCT and that histopathological and immunohistochemical confirmation is essential; they note JGCT is the most frequent pediatric sex cord-stromal tumor subtype, followed by SLCT (citing).
+- Inhibin B and estradiol fell with treatment; a transient rise 15 months after treatment with negative CT and PET normalized spontaneously, and the authors caution against interpreting isolated marker rises as relapse without imaging correlation.
+relevance_to_jgct: 'Differential diagnosis: an estrogen-secreting pediatric SLCT with very high inhibin B and AMH and initial histology suggestive of JGCT, resolved by androgen receptor immunostaining.'
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: Full text read from the PMC PDF. No JGCT patient. Same first author and group as the JGCT toddler case pmid-42927143 but a different patient (age 7 years 4 months vs 2 years 9 months), so no overlap. DICER1 testing not reported.
+review_status: draft
+reviewed_by: null
+reviewed_on: null

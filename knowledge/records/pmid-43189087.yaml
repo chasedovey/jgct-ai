@@ -1,0 +1,39 @@
+source_id: '43189087'
+source_type: pmid
+source_tier: peer_reviewed
+source_url: https://pubmed.ncbi.nlm.nih.gov/43189087/
+retrieved_on: '2027-01-01'
+evidence_basis: abstract
+full_text_source: null
+abstract_source: https://pubmed.ncbi.nlm.nih.gov/43189087/
+language: en
+pmid: '43189087'
+doi: 10.1002/ijgo.71539
+pmcid: null
+title: 'Beyond the norm: Navigating the intricacies of ovarian granulosa cell tumor-insights into diagnosis and management challenges'
+journal: 'International journal of gynaecology and obstetrics: the official organ of the International Federation of Gynaecology and Obstetrics'
+year: 2026
+first_author: Davile M
+study_type: case_series
+tumor_site: ovary
+n_jgct_patients: 2
+age_range: null
+alterations: []
+treatments: []
+presentation:
+- abdominal lump (both JGCT)
+- virilization (one JGCT)
+key_findings:
+- 'Hospital-based retrospective series of 8 granulosa cell tumors treated at a tertiary hospital in Central India, January 2021 to December 2023: 6 adult-type and 2 juvenile-type.'
+- Both juvenile GCT patients presented with an abdominal lump, and one had features of virilization.
+- Imaging showed multiloculated cystic and solid masses; histology across the series included diffuse, trabecular, follicular and spindle-cell patterns.
+- The authors state that tumor stage is a crucial prognostic factor and that intraoperative and histopathological features are pivotal for accurate staging.
+relevance_to_jgct: Small Indian series including 2 JGCT, one presenting with virilization rather than estrogenic signs.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: 'Abstract only: not in PMC, no Unpaywall OA copy, Wiley DOI landing returned HTTP 403 on 2027-01-01. Ages, stages, treatment and outcome of the JGCT patients are not in the abstract. Written from the abstract only; no open route to the full text was found. Replace with a full-text record when one can be read.'
+review_status: draft
+reviewed_by: null
+reviewed_on: null
