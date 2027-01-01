@@ -1,0 +1,42 @@
+source_id: '26107241'
+source_type: pmid
+source_tier: peer_reviewed
+source_url: https://pubmed.ncbi.nlm.nih.gov/26107241/
+retrieved_on: '2027-01-01'
+evidence_basis: full_text
+full_text_source: https://koreascience.or.kr/article/JAKO201533678767333.pdf
+abstract_source: null
+language: en
+pmid: '26107241'
+doi: 10.7314/apjcp.2015.16.11.4787
+pmcid: null
+title: 'Ovarian Cancer in Children and Adolescents: Treatment and Reproductive Outcomes.'
+journal: 'Asian Pacific journal of cancer prevention : APJCP'
+year: 2015
+first_author: Chaopotong P
+study_type: case_series
+tumor_site: ovary
+n_jgct_patients: 1
+age_range: 9 years (JGCT case)
+alterations: []
+treatments:
+- regimen: surgery then CP (platinum plus cyclophosphamide)
+  setting: JGCT reported as stage IC in the chemotherapy paragraph (stage IA in the demographics paragraph)
+  n: 1
+  outcome: not reported individually; 46/48 of the whole series in complete remission
+presentation: []
+key_findings:
+- Retrospective review of 48 ovarian malignancies in patients aged 21 or younger at Siriraj Hospital, Bangkok, Thailand (1990-2009); mean age 16.4 years.
+- One case (2.1%) was a juvenile granulosa cell tumor, the only sex cord-stromal tumor in the series; 44 (91.6%) were germ cell tumors and 3 epithelial.
+- The JGCT patient was 9 years old, one of only 2 patients aged 10 or under; the text calls her tumor stage IA when describing age, but later lists one juvenile granulosa cell tumor case among three stage IC cases that received CP chemotherapy (platinum plus cyclophosphamide).
+- All tumors in the series exceeded 5 cm; abdominal distension was the main symptom (44/48). No JGCT-specific outcome is given; the only recurrence (dysgerminoma) and only death (yolk sac tumor) were not the JGCT.
+- The authors contrast their 2.1% sex cord-stromal share with 5.7% in Brookfield et al (SEER) and 12.3% in Hassan et al.
+relevance_to_jgct: Thai single-center pediatric/adolescent ovarian cancer series containing one 9-year-old with JGCT treated with surgery and platinum-cyclophosphamide; shows JGCT as a small fraction of young-patient ovarian malignancy in this center.
+conflicts_with: []
+overlaps_with: []
+superseded_by: null
+retracted: false
+notes: Ledger title hint said Korea; the study is from Siriraj Hospital, Thailand (PDF hosted on koreascience). Internal inconsistency on JGCT stage (IA vs IC) recorded as stated; no individual outcome for the JGCT case.
+review_status: draft
+reviewed_by: null
+reviewed_on: null
