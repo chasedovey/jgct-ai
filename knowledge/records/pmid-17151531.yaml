@@ -30,7 +30,8 @@ key_findings:
 - The authors describe juvenile forms as rarer, more aggressive and prone to early recurrence.
 relevance_to_jgct: A stage IV adult-age JGCT with early fatal course in a mixed series.
 conflicts_with: []
-overlaps_with: []
+overlaps_with:
+- doi-10.1007_s10269-007-0770-6
 superseded_by: null
 retracted: false
 notes: Written from the abstract only; no open route to the full text was found. Replace with a full-text record when one can be read.
